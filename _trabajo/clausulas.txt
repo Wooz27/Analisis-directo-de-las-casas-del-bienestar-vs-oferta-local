@@ -1,0 +1,125 @@
+﻿Total lines: 9056
+
+===== modificar: 5 hits =====
+L20: que se aprueba la modificaci¾n de las presentes Reglas de Operaci¾n del Programa de Vivienda
+L810: presupuestal del Programa y a la planificaci¾n de obra, pudiendo modificarse el monto de la bolsa al
+L945: Convenio modificatorio: Acuerdo de voluntades entre la persona beneficiaria, la Comisi¾n,
+L3452: autorizar a travÚs de un Convenio modificatorio, o en su caso el instrumento jurÝdico correspondiente
+L8391: posibles modificaciones a partir de los mecanismos y grupos que se determine.
+
+===== enajenar: 1 hits =====
+L952: Comisi¾n, la Persona Promitente Vendedora y la persona beneficiaria en el cual se enajena, para
+
+===== rentar: 62 hits =====
+L33: autoproducida o autoconstruida, en propiedad, arrendamiento o en otras formas legÝtimas de
+L42: diferentes tipos y modalidades, priorizando la atenci¾n a la poblaci¾n en situaci¾n de pobreza,
+L48: preferentemente bienes y servicios normalizados en cualquiera de sus modalidades.
+L99: gÚnero y con enfoque interseccional, asÝ como la participaci¾n de los diferentes actores p·blicos,
+L172: En este sentido, la planeaci¾n habitacional busca integrarse de manera coherente con las
+L312: vulnerabilidad social; promover con los diferentes ¾rdenes de gobierno el desarrollo de vivienda
+L324: la resiliencia frente a los cambios.
+L360: orientados a enfrentar los desafÝos globales mßs apremiantes, como el combate a la pobreza, la
+L434: 6 millones de hogares que residen en viviendas rentadas, el 11.6% destina para pago o renta por
+L466: desigualdad econ¾mica se puede medir en tÚrminos de renta o patrimonio y es una de las principales
+L539: Social, en sus diferentes esquemas.
+L686: defectos aparentes, esto con la validaci¾n de la Supervisi¾n de Obra y el Perito Responsable de la
+
+===== traspasar: 0 hits =====
+
+===== 10 a±os: 0 hits =====
+
+===== a±os genÚrico: 9 hits =====
+L1379: personas mayores (60 a±os y mßs), poblaci¾n indÝgena o afromexicana, j¾venes (18 a 29 a±os) o
+L1888: a) Tener 18 a±os o mßs de edad.
+L1914: a) Tener 18 a±os o mßs de edad.
+L1957: a) Tener 18 a±os o mßs de edad.
+L2232: volverß a ser sujeta de subsidio federal para vivienda en la Comisi¾n durante los 5 a±os posteriores
+L4476: a) Tener 18 a±os o mßs de edad.
+L6436: Los integrantes de la familia ┐Hace 5 a±os en quÚ
+L6535: ┐Hace 5 a±os en quÚ estado de la Rep·blica Mexicana
+L7426: 1. Tener 18 a±os o mßs. En caso de ser menor de edad, deberß acreditar tener dependientes
+
+===== impago: 16 hits =====
+L885: incumplimientos presentados en contra de los Prestadores de Servicios y/o Entidades Ejecutoras.
+L1444: un incumplimiento de parte de la persona beneficiaria que podrß dejar sin efecto el Convenio de
+L2136: DE LAS CAUSAS DE INCUMPLIMIENTO, RETENCIËN, SUSPENSIËN Y/O REDUCCIËN DE
+L2139: D╔CIMA.- En caso de incumplimiento por parte de las personas beneficiarias se podrÝa derivar en
+L2141: Son causas de incumplimiento las siguientes:
+L2152: d) El incumplimiento de alg·n punto se±alado en la regla NOVENA, fracci¾n II "Obligaciones
+L2182: Ante la existencia de incumplimiento, se requerirß a la persona beneficiaria para que, dentro
+L2185: las gestiones necesarias a efecto de subsanar su incumplimiento.
+L2190: De subsistir el incumplimiento, la Comisi¾n, con base en el soporte documental adecuado,
+L3903: la Comisi¾n, y en caso de incumplimiento, se sujetarß a los procedimientos administrativos y
+L4322: de incumplimiento, los PS se sujetarßn a los procedimientos administrativos y judiciales,
+L4719: Operaci¾n para el caso de incumplimiento de las obligaciones de la persona beneficiaria,
+
+===== rescindir: 0 hits =====
+
+===== recuperar: 0 hits =====
+
+===== mensualidad: 0 hits =====
+
+===== tasa: 1 hits =====
+L495: situaci¾n de vulnerabilidad, mediante financiamiento con tasa de interÚs cero y, en algunos casos,
+
+===== 600/630 mil: 0 hits =====
+
+===== 30% ingreso: 8 hits =====
+L435: encima del 30% de sus ingresos corrientes, lo cual representa una carga excesiva. De acuerdo con
+L493: el 29.7% de las y los j¾venes destinan mßs del 30% de sus ingresos al alquiler. Ante este panorama,
+L2566: operaci¾n contempla hasta 30% de subsidio federal aportado por la Comisi¾n, 10% de subsidio
+L2567: federal aportado por la SENER a travÚs del FOTEASE, hasta 30% de ahorro previo de la persona
+L3162: INTEGRAL sustentable de | de hasta de 25 veces el valor de la UMA mensual vigente, en los cuales se podrß otorgar hasta 30%
+L7145: emisiones al menos del 30% de CO2 con IDG al Evaluaci¾n d
+L7170: reducci¾n de emisiones al menos del 30% de CO2 a
+L7421: embargo, existirß un monto recuperable calculado en funci¾n del 30% del ingreso mensual familiar
+
+===== habitada: 10 hits =====
+L136: particulares habitadas en 2024.*
+L1582: habitada y que cumple con los criterios de vivienda adecuada establecidos por la Comisi¾n.
+L1585: nunca ha sido habitada y que cumple con los criterios de vivienda adecuada establecidos por la
+L2277: procedimiento de actualizaci¾n permanente del Catßlogo referido. El domicilio geogrßfico para la
+L3805: O para grupos poblacionales especÝficos, establecida por su cabeza de sector o por la Presidencia
+L5353: permanente, contenidas en las Leyes Federales y/o Locales aplicables, los acuerdos emitidos por
+L5431: a. Habitada a con comercio Ejemplo: escuela, templo
+L5432: Deshabitada
+L5565: incluyÚndose usted, ┐Cußntas personas habitan la  IncluyÚndose usted, ┐Cußntas personas viven de forma permanente
+L7226: o Intervenciones artÝsticas permanentes en
+
+===== ampliaci¾n: 29 hits =====
+L745: Ampliaci¾n de vivienda: Acci¾n de incrementar los metros cuadrados de construcci¾n de
+L746: una vivienda edificada con anterioridad. La ampliaci¾n considera el concepto de progresividad que
+L1661: autoproducci¾n de vivienda nueva, ampliaci¾n o mejoramiento de vivienda, priorizando a las
+L2503: acciones de: mejoramiento de vivienda, ampliaci¾n de vivienda, vivienda nueva y rehabilitaci¾n de
+L2640: d) Ampliaci¾n de Vivienda. La Comisi¾n podrß otorgar subsidio con el prop¾sito de incrementar la
+L2651: Cuando la Ampliaci¾n es financiada por medio del esquema de cofinanciamiento con crÚdito,
+L2654: ampliaci¾n de vivienda).
+L2832: de vivienda, ampliaci¾n de vivienda, vivienda nueva, reconstrucci¾n parcial de vivienda,
+L2852: vivienda, ampliaci¾n de vivienda, vivienda nueva, rehabilitaci¾n de vivienda edificada con sistemas
+L2857: integral del mejoramiento de vivienda, la ampliaci¾n de vivienda, vivienda nueva, vivienda edificada
+L2869: vivienda, ampliaci¾n de vivienda, vivienda nueva, rehabilitaci¾n de vivienda edificada con sistemas
+L2880: vivienda, ampliaci¾n de vivienda, vivienda nueva, rehabilitaci¾n de vivienda edificada con sistemas
+
+===== condominio: 2 hits =====
+L1564: en condominio o copropiedad y que cumplen con los criterios de vivienda adecuada, establecidos
+L3195: propiedad en condominio o lote familiar en los que existan mßs de tres viviendas, se
+
+===== herencia: 0 hits =====
+
+===== venta: 20 hits =====
+L884: Informes de Resultados que deriven en sanci¾n, solventaci¾n o improcedencia de quejas y/o
+L1007: discapacidad, y el nivel socioecon¾mico, entre otras; multiplicando las desventajas, incrementando
+L1324: y, en su caso, concreta la venta de un bien inmueble nuevo o usado.
+L1472: 24 La preocupaci¾n por los "grupos vulnerablesö, producto de la nueva realidad mundial y regional, se hizo evidente en los a±os noventa en
+L2694: cubierta, piso, ventanas, puertas, instalaci¾n hidrßulica, elÚctrica y/o sanitaria.
+L4124: A travÚs de dicho Convenio de Adquisici¾n, se establece la promesa de compraventa
+L4131: 1. El precio de venta.
+L4329: A travÚs de dicho Convenio de Adquisici¾n, se establece la promesa de compraventa
+L4332: precio de venta, forma de pago, gastos derechos, honorarios e impuestos, entrega de posesi¾n y
+L5097: solventaci¾n de las observaciones planteadas por los ¾rganos de control.
+L5124: solventaci¾n de las observaciones planteadas por los ¾rganos fiscalizadores.
+L5209: detectadas, hasta su total solventaci¾n.
+
+===== uso exclusivo: 0 hits =====
+
+===== plazo: 0 hits =====

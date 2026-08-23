@@ -1,0 +1,539 @@
+﻿
+==================== PLAZO PAGOS HASTA 30 (line 3872) ====================
+L3847: Operaci¾n.
+L3848: 
+L3849: Asimismo, en los casos en que se reciban solicitudes ciudadanas de personas residentes de
+L3850: alguna de las zonas de intervenci¾n definidas y a·n no se hubiere emitido la convocatoria respectiva,
+L3851: la Comisi¾n proporcionarß orientaci¾n a las personas solicitantes a travÚs de los canales de
+L3852: comunicaci¾n se±alados en el la regla CUADRAG╔SIMA PRIMERA de las presentes Reglas, a
+L3853: efecto de que cuenten con informaci¾n suficiente respecto del proceso operativo del esquema, los
+L3854: 
+L3855: 
+L3856: 
+L3857: ===PAGE 59===
+L3858: Desarrollo Territorial ' SS Conavi
+L3859: 
+L3860: SecrutarÝa de Desarrollo agraeto, Territorial y Urbano lo viienda
+L3861: 
+L3862: criterios de elegibilidad y los requisitos documentales aplicables, a fin de garantizar su participaci¾n
+L3863: en condiciones de igualdad una vez publicada la convocatoria correspondiente.
+L3864: 
+L3865: La determinaci¾n de las zonas de intervenci¾n se realizarß en funci¾n de la disponibilidad
+L3866: programßtica y presupuestaria con que cuente la Comisi¾n, atendiendo lo establecido en la regla
+L3867: VIGESIMA PRIMERA.
+L3868: 
+L3869: La Comisi¾n asume el costo de la vivienda mediante un subsidio del 100%. El monto
+L3870: recuperable se calcula multiplicando los pagos mensuales iguales por el 30 por ciento del ingreso
+L3871: mensual familiar reportado por la persona beneficiaria al momento de solicitar su inscripci¾n al
+L3872: Programa. El plazo para estos pagos se determinarß de com·n acuerdo, pudiendo ser de hasta 30
+L3873: a±os, lo cual se formalizarß al suscribir los instrumentos jurÝdicos correspondientes. La diferencia
+L3874: entre el costo total de la vivienda y el monto recuperable constituye el subsidio aplicable (Anexo 10).
+L3875: 
+L3876: a) Asignaci¾n de Prestadores de Servicios.
+L3877: 
+L3878: La Comisi¾n, por conducto del ComitÚ de Evaluaci¾n TÚcnica, derivado de una revisi¾n
+L3879: realizarß las-asignaciones de Prestadores de servicios siempre y cuando cumplan con los criterios
+L3880: establecidos en la normatividad aplicable, y garantizarß, en cada uno de los casos, su validez seg·n
+L3881: el tipo de registro, para garantizar el cumplimiento de dichos criterios.
+L3882: 
+L3883: Esta propuesta de asignaci¾n serß aprobada por el ComitÚ de Evaluaci¾n TÚcnica de la
+L3884: Comisi¾n.
+L3885: 
+L3886: b) Validaci¾n y aprobaci¾n de Proyecto de intervenci¾n.
+L3887: 
+L3888: La Comisi¾n revisa la pertinencia de los proyectos ejecutivos presentados por los
+L3889: Prestadores de servicios, y verifica que cuentan con los criterios tÚcnicos de seguridad estructural,
+L3890: habitabilidad, sustentabilidad, asequibilidad y presupuesto a utilizar, de acuerdo con la normatividad
+L3891: aplicable.
+
+==================== PLAZO ACORDADO PAGO (line 2340) ====================
+L2325: 
+L2326: l. Vivienda para el Bienestar
+L2327: 
+L2328: El esquema de operaci¾n de Vivienda para el Bienestar tiene por objeto atender las
+L2329: necesidades habitacionales de la poblaci¾n prioritaria mediante la aplicaci¾n de recursos federales
+L2330: otorgados en forma de subsidio, los cuales podrßn integrarse a un mecanismo financiero
+L2331: administrado por la Financiera para el Bienestar, conforme a lo que establezcan los instrumentos
+L2332: jurÝdicos correspondientes.
+L2333: 
+L2334: Su finalidad es contribuir a la reducci¾n del rezago habitacional y las necesidades de
+L2335: vivienda nueva en hogares de bajos ingresos y que no cuenten con un mecanismo de afiliaci¾n a la
+L2336: seguridad social para acceder a un financiamiento que les permita obtener una vivienda adecuada.
+L2337: 
+L2338: Los recursos otorgados en este esquema son recuperables hasta por un monto que no
+L2339: superarß el 30 por ciento del ingreso mensual familiar reportado por la persona beneficiaria al
+L2340: momento de solicitar su inscripci¾n al Programa, durante el plazo acordado para su pago. En los
+L2341: casos que exista una diferencia entre el costo total de la vivienda y el monto recuperable, constituye
+L2342: el subsidio aplicable.
+L2343: 
+L2344: Para la identificaci¾n de las posibles personas beneficiarias y, atendiendo los criterios de
+L2345: elegibilidad establecidos en regla OCTAVA fracci¾n lll de las presentes Reglas, la Comisi¾n emitirß
+L2346: convocatorias dirigidas preferentemente a las personas residentes en las zonas prioritarias de
+L2347: atenci¾n que determine la Comisi¾n.
+L2348: 
+L2349: 
+L2350: 
+L2351: ===PAGE 36===
+L2352: Desarrollo Territorial | ES Conavi
+L2353: 
+L2354: SecretarÝa de Desarrollo Agraeto, Territoial y Urbano anal e Vivienda
+L2355: 
+L2356: La mecßnica operativa del proceso de selecci¾n considera dos fases, en la primera se
+L2357: recabarß la informaci¾n y documentaci¾n de las personas solicitantes mediante la CÚdula de
+L2358: Informaci¾n Socioecon¾mica, secci¾n "A" (Anexo 1) y la recepci¾n de su expediente fÝsico, en apego
+L2359: a lo previsto en el Anexo 3, para lo cual se establecerß una mecßnica operativa coordinada con la
+L2360: SecretarÝa de Bienestar.
+L2361: 
+L2362: Una vez verificada la informaci¾n y documentaci¾n, se procederß a la preselecci¾n de las
+L2363: personas solicitantes que cumplan con los criterios de elegibilidad y los requisitos previstos en las
+L2364: presentes Reglas, quienes continuarßn a la segunda fase del proceso, en la que preferentemente,
+
+==================== TABLA AMORTIZACION ENTREGA VIVIENDA (line 2058) ====================
+L2038: intervenci¾n de vivienda y la ejecuci¾n, con la finalidad de que Úl mismo atienda sus necesidades,
+L2039: conforme a los recursos disponibles.
+L2040: 
+L2041: m) Ejercer las acciones o medios de defensa contra los actos y resoluciones emitidos por la
+L2042: Comisi¾n, en tÚrminos de la Ley Federal de Procedimiento Administrativo y normativa interna
+L2043: aplicable.
+L2044: 
+L2045: n) Designar a una persona sustituta para que se haga cargo de la administraci¾n de los
+L2046: recursos que le han sido asignados, en casos de fallecimiento, ausencia o incapacidad. Estos casos
+L2047: son enunciativos mßs no limitativos. La sustituci¾n serß dada a conocer ante el ComitÚ de
+L2048: Financiamiento.
+L2049: 
+L2050: Adicionalmente las personas beneficiarias del esquema de cofinanciamiento con crÚdito y
+L2051: Vivienda para el bienestar, ademßs de las anteriores tienen derecho a:
+L2052: 
+L2053: a) Recibir informaci¾n precisa sobre los requisitos relacionados con el crÚdito que
+L2054: complementa el subsidio que otorga la Comisi¾n.
+L2055: 
+L2056: b) Recibir la informaci¾n completa acerca de los requisitos para acceder al subsidio en el
+L2057: esquema de cofinanciamiento, tales como: afiliaci¾n, historial crediticio, garantÝas lÝquidas o
+L2058: prendarias, tasas de interÚs, costo anual, monto total a pagar, ahorro previo, vigencia y cualquier
+L2059: costo asociado al crÚdito.
+L2060: 
+L2061: En el caso de personas beneficiarias por el esquema de Vivienda para el Bienestar, tienen
+L2062: derecho a:
+L2063: 
+L2064: Una vez entregada la vivienda, hacer de su conocimiento los plazos acordados para realizar
+L2065: sus aportaciones para que acuda a las sucursales de Financiera para el Bienestar para llevarlos a
+L2066: cabo. Por lo que deberß conocer, mediante una tabla de amortizaci¾n, los pagos mensuales y el
+L2067: plazo establecido para liquidarlos.
+L2068: 
+L2069: Il Obligaciones de las personas beneficiarias
+L2070: 
+L2071: a) Cumplir con lo dispuesto en las presentes Reglas de Operaci¾n.
+L2072: 
+L2073: b) Proporcionar informaci¾n que se le requiera relacionada con el subsidio y ejecuci¾n de la obra.
+L2074: Cc) Para la modalidad de autoproducci¾n, cumplir y acatar hasta su conclusi¾n el proyecto de
+L2075: intervenci¾n realizado por el Asistente tÚcnico u Organismo Ejecutor de Obra, en que previamente
+L2076: 
+L2077: haya participado y aceptado; con excepci¾n de los casos operados con acompa±amiento social, en
+L2078: el que esta fase del proceso se establece en el instrumento de cierre, (Anexo 5).
+L2079: 
+L2080: d) Permitir el acceso a su domicilio, en el momento que se le sea requerido, para el levantamiento
+L2081: de necesidades y el desarrollo de la obra, tal cual fuera acordado, al personal que se lo solicite, el
+L2082: cual estarß identificado plenamente con su gafete y, en su caso, chaleco oficial.
+
+
+################ RESTO CONVOCATORIA PVB (L7450-7850) ################
+L7450: 36 De acuerdo al valor mensual de la UMA vigente establecido por el INEGI.
+L7451: 
+L7452: 2025 Heroica Escuela Naval Militar No. 669, piso 2 y 3, Col Presidentes Ejidales 1ra Secci¾n,
+L7453: 
+L7454: A±o de AlcaldÝa Coyoacßn, C.P, 04470, Ciudad de MÚxico, TelÚfono: 55,9138.9991 weww.gob.mx/conavi
+L7455: : A A A
+L7456: La Mujer
+L7457: 
+L7458: IndÝgena
+L7459: 
+L7460: 
+L7461: 
+L7462: ===PAGE 113===
+L7463: SecretarÝa de Desarrolla Agrario, Territorial y Urbano
+L7464: 
+L7465: Desarroilo Territorial | ES Conavi
+L7466: 
+L7467: F) PROCESO DE SELECCIËN
+L7468: 
+L7469: 1. Fase de registro
+L7470: Las personas interesadas podrßn realizar su registro de forma individual y directa a travÚs de la
+L7471: plataforma digital habilitada por la Conavi, o bien, en los m¾dulos fÝsicos que se determinen.
+L7472: 
+L7473: La informaci¾n sobre el registro podrß ser consultada en la siguiente direcci¾n electr¾nica:
+L7474: https://sistemaintegral.conavi.gob.mx:81/pvb/H/Inicio
+L7475: 
+L7476: En cada convocatoria, la organizaci¾n del registro se definirß con base en criterios como orden
+L7477: alfabÚtico, registro general u otros mecanismos que garanticen un proceso ordenado y transparente.
+L7478: 
+L7479: Documentaci¾n requerida para registro de solicitud (en formato PDF o bien, original y copia para
+L7480: entrega fÝsica y cotejo):
+L7481: 
+L7482: * Acta de nacimiento
+L7483: 
+L7484: * Comprobante de domicilio no mayor a tres meses
+L7485: Se considerarßn los siguientes documentos: luz, agua, predial, servicios privados (banco, telefonÝa)
+L7486: o los emitidos por autoridad municipal o vecinal/agraria
+L7487: 
+L7488: * Clave Unica de Registro de Poblaci¾n (CURP), certificada por RENAPO
+L7489: 
+L7490: * Identificaci¾n oficial vigente
+L7491: Se considerarßn ·nicamente los siguientes documentos: Credencial para votar (INE), Pasaporte,
+L7492: Licencia de Conducir, Cartilla de Identidad del Servicio Militar
+L7493: 
+L7494: * Carta de No Derechohabiencia.
+L7495: 
+L7496: * Comprobante de ingresos (correspondiente a 3 quincenas anteriores inmediatos a la fecha
+L7497: 
+L7498: del registro)
+L7499: En caso de no contar con comprobantes de ingresos emitidos por un patr¾n, podrß presentar carta
+L7500: de declaraci¾n de ingresos.
+L7501: 
+L7502: * De ser el caso, certificado de discapacidad emitido por una instituci¾n p·blica de salud.
+L7503: 
+L7504: * Carta de declaraci¾n de no propiedad.
+L7505: 
+L7506: Nota: No se podrß concluir el registro si la documentaci¾n no se presenta completa en los formatos
+L7507: solicitados.
+L7508: 
+L7509: 2. Perfilamiento de las solicitudes y publicaci¾n de Resultados
+L7510: Una vez revisada la informaci¾n y documentaci¾n, la Conavi publicarß en su pßgina oficial
+L7511: https: /Awww.gob.mx/conavi_, los resultados de las personas que cumplieron con los criterios de
+L7512: elegibilidad y requisitos, mismos que podrßn consultarse con su CURP o folio de registro.
+L7513: 
+L7514: 3. Visita domiciliaria
+L7515: Posterior a la publicaci¾n de resultados, preferentemente, se llevarßn a cabo visitas domiciliarias
+L7516: conforme a la mecßnica operativa coordinada con la SecretarÝa de Bienestar, en la que se recabarß
+L7517: informaci¾n complementaria.
+L7518: 
+L7519: 4. Sorteo
+L7520: En los casos en que la demanda de personas solicitantes preseleccionadas, exceda la disponibilidad
+L7521: de viviendas, la selecci¾n de potenciales personas beneficiarias se llevarß a cabo mediante un
+L7522: sorteo.
+L7523: 
+L7524: Dicho sorteo serß realizado mediante el mecanismo electr¾nico o fÝsico que determine la Conavi.
+L7525: 
+L7526: Las personas seleccionadas en el sorteo deberßn entregar la documentaci¾n que se±ale la Conavi,
+L7527: en los plazos que para ello se establezcan.
+L7528: 
+L7529: PR
+L7530: 202 5 Heroica Escuela Naval Militar No. 669, piso 2 y 3, Col Presidentes Ejidales 1ra Secci¾n,
+L7531: A±o de Alcaldia Coyoacßn, C.P. 04470, Ciudad de MÚxico, TelÚfono: 55.9138.9991 www.gob.mx/conavi
+L7532: 
+L7533: La Mujer
+L7534: IndÝgena
+L7535: 
+L7536: 
+L7537: 
+L7538: ===PAGE 114===
+L7539: SecretarÝa de Desarrollo Agrario, Territorial y Urano
+L7540: 
+L7541: Desarroilo Territorial | SS Conavi
+L7542: 
+L7543: 5. Resultados Finales
+L7544: Los resultados del sorteo serßn publicados en la pßgina oficial de la  Conavi
+L7545: https://www.gob.mx/conavi, sitio en el que las personas participantes en el sorteo podrßn consultar
+L7546: los resultados mediante su CURP o folio.
+L7547: 
+L7548: Los resultados del perfilamiento o en su caso del sorteo, se presentarßn ante el ComitÚ de
+L7549: Financiamiento de la Conavi, para la asignaci¾n de financiamientos a las personas seleccionadas,
+L7550: conforme a la normatividad aplicable.
+L7551: 
+L7552: G) ENTREGA DE VIVIENDA
+L7553: Las viviendas serßn entregadas a las personas que resulten beneficiarias del Programa, conforme a
+L7554: los criterios establecidos por la Conavi, una vez que las obras se encuentren concluidas.
+L7555: 
+L7556: El proceso de asignaci¾n de viviendas, atenderß los criterios que para el efecto se establezcan.
+L7557: 
+L7558: H) MONTO RECUPERABLE
+L7559: Una vez entregada la vivienda, Financiera para el Bienestar proporcionarß a las personas
+L7560: beneficiarias, una tabla de pagos mensuales equivalente al monto recuperable y a los gastos
+L7561: operativos (comisiones) que se generen, dentro de los plazos que se establezcan.
+L7562: 
+L7563: I) CONSIDERACIONES GENERALES
+L7564: 
+L7565: * Las personas no seleccionadas podrßn participar en futuras convocatorias.
+L7566: 
+L7567: * El ComitÚ de Financiamiento, es la instancia responsable de aprobar los financiamientos a las
+L7568: personas seleccionadas.
+L7569: 
+L7570: * Los asuntos no previstos en esta convocatoria serßn resueltos por la Comisi¾n Nacional de
+L7571: Vivienda.
+L7572: 
+L7573: * El uso o presentaci¾n de documentos falsos o ap¾crifos es un delito, en caso de presentarlos
+L7574: se darß aviso a las autoridades correspondientes y se cancelarßn los trßmites del proceso de
+L7575: registro o el financiamiento otorgado.
+L7576: 
+L7577: * Todos los trßmites o gestiones que se realicen para acceder al Programa son gratuitos. La
+L7578: Conavi no cuenta con gestores ni intermediarios.
+L7579: 
+L7580: * Los datos personales serßn tratados en tÚrminos de la Ley de Transparencia y Acceso a la
+L7581: Informaci¾n P·blica y la Ley General de Protecci¾n de Datos Personales en Posesi¾n de Sujetos
+L7582: Obligados.
+L7583: 
+L7584: J) MEDIOS DE CONTACTO
+L7585: 
+L7586: Para recibir orientaci¾n sobre la presente convocatoria, podrßn comunicarse a travÚs de los medios
+L7587: de contacto institucionales:
+L7588: 
+L7589: * Portal Ciudadano: www.portalciudadano.conavi.gob.mXx
+L7590: 
+L7591: * VÝa mensajes de WhatsApp a ôConavi te Atiendeö: 55 3641 2171
+L7592: * Correo electr¾nico: atencionciudadana(Oconavi.gob.mx
+L7593: 
+L7594: * TelÚfono: 55 9138 9991, opci¾n 1
+L7595: 
+L7596: ═
+L7597: Soi
+L7598: 202 5 Heroica Escuela Naval Militar No. 669, piso 2 y 3; Col Presidentes Ejidales 1ra Secci¾n,
+L7599: A±o dÝ AlcaldÝa Coyoacßn, C.P. 04470, Ciudad de MÚxico, TelÚfono: 55.9138,9991 www.gob.mx/conavi
+L7600: AE A EEE ETE ARETES T SATA
+L7601: 
+L7602: La Mujer
+L7603: IndÝgena
+L7604: 
+L7605: 
+L7606: 
+L7607: ===PAGE 115===
+L7608: 3; Desarrollo Territorial | 22% Conavi
+L7609: 
+L7610: SecretarÝa de Desarrollo Agrario, Territorial y Urbano E
+L7611: 
+L7612: Anexo 10
+L7613: Tabla indicativa de pagos del esquema de Vivienda para el bienestar
+L7614: 
+L7615: ANEXO 9
+L7616: 
+L7617: Tabla indicativa de pagos del esquema de Vivienda para el bienestar
+L7618: 
+L7619: Ingreso mensual Afectaci¾n Pago
+L7620: 
+L7621: Pazo Monto Recuperable Subsidio
+L7622: al ingreso mensual
+L7623: ╔S S para pagar % del 2% del
+L7624: familiar aplicable y Pesos total Pesos total
+L7625: 
+L7626: Cero pesos de ingreso 0 [e] 0 0 O $500,000. 100%.
+L7627: de1A 1,000 Hasta Hasta or o
+L7628: pesos $300 soeogo | 216% |s 392000] 784%
+L7629: 
+L7630: 075 LOOTA Hasta: Hasta AS
+L7631: 
+L7632: mÚ 2,000 | ss00 2 saomo | 192% [5 284000] 568%
+L7633: 
+L7634: Lal AS Loa Ms lors 116000] 352%
+L7635: 
+L7636: Ze | 3000 8 2 lso ma E ss2ao0o ps e 24
+L7637: 
+L7638: gS > e Ç oO
+L7639: 
+L7640: el 3,001 A 2 Hasta e A Hasta >
+L7641: 
+L7642: A 4,000 S╔ | osizo Em al saczodo | 094% [5 68000] 156%
+L7643: 
+L7644: pd 3 Y
+L7645: 
+L7646: ES O QA sso0000 | 00.0% |s  - | 00%
+L7647: 8,475 o A $51,489 ö
+L7648: 
+L7649: E BAT6A 3 5 328
+L7650: 
+L7651: Ez E e] o
+L7652: 
+L7653: E 12,000 E ga E $500,000 | 100.0% | s 0.0%
+L7654: 
+L7655: PEZ Zo
+L7656: 
+L7657: úe + mM
+L7658: 
+L7659: 20m D
+L7660: 
+L7661: 3 97. 52,084 ssoo000 | 10.0% |s  - | 00%
+L7662: 
+L7663: El ,
+L7664: 
+L7665: NOTAS: El costo de la vivienda es variableeg·n la regi¾n y las caracterÝsticas del proyecto, por lo que
+L7666: los montos aquÝ se±alados solo son indicativos para una vivienda con un costo estimado de 500 mil pesos.
+L7667: 
+L7668: Alcaldia Coyoacßn, C.P. 04470, Ciudad de MÚxico, TelÚfono: 55.9138.9991 wew.gob.mx/conavi
+L7669: 
+L7670: La Mujer
+L7671: IndÝgena
+L7672: 
+L7673: 202 5 Heroica Escuela Naval Militar No. 669, piso 2 y 3, Col Presidentes Ejidales ira Secci¾n,
+L7674: A±o de
+L7675: 
+L7676: 
+L7677: 
+L7678: ===PAGE 116===
+L7679: ; Desarrollo Territorial | PES Conavi
+L7680: 
+L7681: acota de Desarrolo gral Tere y Urbano 1
+L7682: 
+L7683: Anexo 11
+L7684: 
+L7685: ACTA DE T╔RMINO DE LOS TRABAJOS DE EDIFICACIËN
+L7686: 
+L7687: Ubicaci¾n:
+L7688: Municipio:
+L7689: 
+L7690: Entidad Federativa:
+L7691: 
+L7692: Organismo ejecutor de obra: Raz¾n Social /n·mero de registro
+L7693: Supervisi¾n de Obra: Raz¾n Social /n·mero de registro.
+L7694: 
+L7695: ACTA ADMINISTRATIVA QUE SE CELEBRA CON MOTIVO DE LA TERMINACIËN DE LOS
+L7696: TRABAJOS DE EDIFICACIËN DE __ (con letra) viviendas, (especificar si existen n·mero de
+L7697: cajones de estacionamiento), asÝ como las obras complementarias de las mismas, referente al
+L7698: inmueble ubicado en , Municipio , Entidad Federativa , siendo las
+L7699: _: hrs.deldÝa__de____ del 202_ estando presentes las personas siguientes: ù_ùùùùùùù--ùù-
+L7700: 
+L7701: En representaci¾n del Organismo Ejecutor de Obra, (Raz¾n Social n·mero de registro) comparece
+L7702: el C. , en su carßcter de quien en Úste acto da por terminados
+L7703: los trabajos de construcci¾n de __ (en letra) viviendas, (en su caso especificar cajones de
+L7704: estacionamiento), asÝ como las obras complementarias desarrolladas; verificando esta terminaci¾n,
+L7705: mediante una revisi¾n de la obra materia del contrato de prestaci¾n de servicios, encontrßndose
+L7706: limpia y sin defectos aparentes, Çl lo rencia --, en su carßcter de , Quien
+L7707: fue responsable de la SUPERVISIËN DE OBRA de los trabajos de edificaci¾n y en representaci¾n
+L7708: de las personas beneficiarias conforme a lo estipulado en el contrato de prestaci¾n de servicios
+L7709: celebrado, asÝ mismo comparece el Ci --, en su carßcter de DIRECTOR
+L7710: RESPONSABLE DE OBRA. DRO - NUMERO
+L7711: 
+L7712: Por otra parte, de la Comisi¾n Nacional de Vivienda comparece en su calidad de Titular de la
+L7713: Subdirecci¾n General de Operaci¾n el C. pa
+L7714: 
+L7715: Las personas antes mencionadas se han reunido, para efectos de hacer constar a travÚs de este
+L7716: instrumento la terminaci¾n de las obras, que en forma total se han edificado en el inmueble
+L7717: precisado, mismas que se realizaron de acuerdo con las estipulaciones contenidas en el contrato de
+L7718: obra a precio alzado, de fecha __ de del 202, en donde se pact¾ como objeto del contrato
+L7719: la edificaci¾n de __ (con letra) viviendas, (en su caso cajones de estacionamiento) asÝ como las
+L7720: obras complementarias de las mismas.
+L7721: 
+L7722: Manifestando las partes que aquÝ intervienen que el organismo ejecutor de obra se oblig¾ a iniciar
+L7723: las obras de referencia el dÝa __ de de 202_, fecha pactada en el contrato de obra, siendo la
+L7724: fecha real de inicio de los trabajos el dÝa __ de de 202_, terminadas el dÝa__ de___ de 202, 2
+L7725: 
+L7726: 202 5 Heroica Escuela Naval Militar No. 669, piso 2 y 3, Col Presidentes Ejidales 1ra Secci¾n, :
+L7727: 
+L7728: A±o de Alcaldia Coyoacßn, C.P, 04470, Ciudad de MÚxico, TelÚfono: 55,9138.9991 www.gob.mx/conavi
+L7729: La Mujer
+L7730: IndÝgena
+L7731: 
+L7732: 
+L7733: ===PAGE 117===
+L7734: Desarrollo Territorial | ES Conavi
+L7735: 
+L7736: NE ctra o nera ft oracion
+L7737: 
+L7738: fechas avaladas por la supervisi¾n el C.
+L7739: beneficiarias, en este acto.
+L7740: 
+L7741: Con el objeto de celebrar el finiquito de obra respectivo al organismo ejecutor de obra, (raz¾n social).
+L7742: se obliga a entregar a las personas beneficiarias, en un plazo que no excederß de 30 dÝas hßbiles,
+L7743: contados a partir de la firma del presente instrumento, los documentos faltantes correspondientes a
+L7744: garantÝas de calentadores, bombas de servicio hidrßulico, electro niveles de tinacos y cisternas e
+L7745: impermeabilizaciones de azoteas y muros exteriores, asÝ como el Manual de Operaci¾n y
+L7746: Mantenimiento de los Equipos ElÚctricos e Hidrßulicos; por otra parte entregarß a la Comisi¾n
+L7747: Nacional de Vivienda en el periodo antes indicado, Planos y Bitßcora de obra. ùùuùu.aùaaùammùùùù
+L7748: No obstante, deberß considerarse que la obra se mantiene bajo resguardo del organismo ejecutor
+L7749: de obra hasta en tanto no se reciba de com·n acuerdo con la Comisi¾n Nacional de Vivienda, con
+L7750: la entrega-recepci¾n de las llaves para su posterior entrega a las personas beneficiarias.ùùùùù-ù-
+L7751: 
+L7752: En virtud de que las obras se encuentran terminadas en su totalidad, asÝ como habiÚndose realizado
+L7753: de acuerdo a las especificaciones convenidas, en este acto se da constancia de su terminaci¾n, no
+L7754: quedando liberado el organismo ejecutor de obra de la entrega de los documentos ya se±alados, asÝ
+L7755: mismo serß responsable de cualquier vicio oculto que pudiera surgir y para el efecto entregarß una
+L7756: fianza expedida por una instituci¾n legalmente constituida, que ampare por un periodo de dos a±os
+L7757: los defectos o vicios ocultos de las obras que se entregan.
+L7758: 
+L7759: AsÝ mismo, se hace constar que una vez suscrita la presente acta, el Organismo Ejecutor de Obra
+L7760: se obliga a cumplir con lo dispuesto en su relaci¾n contractual, que a la letra dice: ô... entregar todas
+L7761: y cada una de las viviendas que resulten, por los servicios de edificaci¾n que se le contratan,
+L7762: asÝ como las llaves de las mismas, ·nica y directamente a la Comisi¾n Nacional de Vivienda,
+L7763: quedando estrictamente prohibido entregar directamente dichas viviendas a las personas
+L7764: beneficiarias...ö.
+L7765: 
+L7766: Por lo anterior, se deberß garantizar que las viviendas se mantengan libres de cualquier controversia
+L7767: de posesi¾n y completamente vacÝas.
+L7768: 
+L7769: Estando presentes las partes que en ella intervienen, se cierra la presente acta administrativa que
+L7770: se celebra con motivo de la terminaci¾n de los trabajos de edificaci¾n de __ (con letra) viviendas,
+L7771: (en su caso cajones de estacionamiento), asÝ como las obras complementarias de las mismas,
+L7772: referente al inmueble ubicado en calle , Municipio , entidad
+L7773: Federativa , siendo las __: hrs. del dÝa __ de ___ del a±o 202x, firmando al
+L7774: calce y al margen todas las partes que en ella intervienen.
+L7775: 
+L7776: H
+L7777: 
+L7778: 202 Heroica Escuela Naval Militar No. 669, piso 2 y 3, Col Presidentes Ejidales Tra Secci¾n,
+L7779: A±o de AlcaldÝa Coyoacßn, C.P. 04470, Ciudad de MÚxico, TelÚfono: 55.9138.9991 www.gob.mx/conavi
+L7780: A A
+L7781: 
+L7782: La Mujer
+L7783: IndÝgena
+L7784: 
+L7785: 
+L7786: 
+L7787: ===PAGE 118===
+L7788: ; Desarrollo Territorial | PES Conavi
+L7789: 
+L7790: Mas SecretarÝa de Desarraia Agrario, Territori y Urtane
+L7791: 
+L7792: ôEL ORGANISMO EJECUTOR DE DIRECTOR RESPONSABLE DE OBRA
+L7793: OBRAö
+L7794: REPRESENTANTE LEGAL /NUM REG. NUM. DRO -
+L7795: REGISTRO
+L7796: RECIBE LA OBRA POR LA VERIFICA LA TERMINACIËN EN
+L7797: COMISIËN NACIONAL DE VIVIENDA REPRESENTACIËN DE LAS PERSONAS
+L7798: BENEFICIARIAS
+L7799: ôLA SUPERVISIËNö
+L7800: DIRECCIËN REGIONAL. REPRESENTANTE LEGAL/NUM
+L7801: REGISTRO
+L7802: 
+L7803: 2025 Heroica Escuela Naval Militar No. 669, piso 2 y 3, Col Presidentes Ejidales ira Secci¾n,
+L7804: A±o de AlcaldÝa Coyoacßn, C.P. 04470, Ciudad de MÚxico, TelÚfono: 55,9138.9991 www.gob.mx/conavi
+L7805: A A
+L7806: 
+L7807: La Mujer
+L7808: IndÝgena
+L7809: 
+L7810: 
+L7811: 
+L7812: ===PAGE 119===
+L7813: ┐5 Desarrollo Territorial |
+L7814: 
+L7815: Secretaria de Desarrolla Agrario, Territorial y Urisane
+L7816: 
+L7817: Anexo 12
+L7818: 
+L7819: Otorgamiento de Subsidio 100% Conavj
+L7820: 
+L7821: A? reporta orretaCOn 3 HO del meca inca de enc, de
+L7822: "acute cos o ssuleci en las 20 y normaacand aotct,
+L7823: 
+L7824: |3.Cocrdin contes sacos artis el roses e taptci¾n de sem ye
+L7825: naar sordane
+L7826: 
+L7827: 3. coords con tos al
+L7828: tecci¾n de lada
+L7829: 
+L7830: exun¾eios la sona an que dele rcicae la,
+L7831: pesto de pes¾ eco ases one
+L7832: 
+L7833: 6 Se nal ainfornaci¾, testar ol paramienio corispancieto.
+L7834: sama. e sente eu lo poros na Dayarecido ua sano Jer en lr:
+L7835: aires esten enano).
+L7836: 
+L7837: 8 coat le lotmaci¾n Y Acabo 3 pncooeaa prrbmenar de a 2, Praga vas pora astcci¾n e toi as
+L7838: Vrtararcos. . en e orton comics a
+L7839: 
+L7840: ocaso gr la no
+L7841: 
+L7842: 9. megr lo asracnes o Prestar de
+L7843: 
+L7844: 22 Apra cua ran 110 Sresertacaoz antes de srancioneo. ld
+L7845: 
+L7846: le imc
+L7847: Laa toma os rumanos portes
+L7848: 
+L7849: follan hd | e 19 too icon secos ,

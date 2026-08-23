@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "titulo": "Tu casa en Tizimín: Casas del Bienestar vs. la oferta local",
+    "fecha_analisis": "2026-08-23",
+    "moneda": "MXN",
+    "nota": "Todas las cifras provienen de las fuentes listadas al final. Editar esta archivo cambia los datos de la aplicación completa."
+  },
+
+  "bienestar": {
+    "descripcion": "Programa federal Vivienda para el Bienestar (Conavi/Infonavit) para personas sin seguridad social que ganan hasta 2 salarios mínimos.",
+
+    "costos": {
+      "costo_referencia_dof": 500000,
+      "costo_minimo_reportado_yucatan": 500000,
+      "costo_maximo_reportado_yucatan": 600000,
+      "tope_reportado_nacional": 630000,
+      "interes_porcentaje": 0,
+      "porcentaje_ingreso_mensualidad": 0.30,
+      "plazo_maximo_meses": 360,
+      "nota_costo": "La RO 2026 (Anexo 10) usa $500,000 como costo referencial. En Yucatán los medios reportan entre $500,000 y $600,000."
+    },
+
+    "tabulador_oficial_dof": {
+      "explicacion": "Tabla indicativa de pagos (Anexo 10, RO 2026) con costo referencial de $500,000. A mayor ingreso, menor subsidio. Solo 4 valores son oficiales (leídos del DOF); los demás se calculan con la fórmula del programa: monto_recuperable = 0.30 x ingreso x 360.",
+      "ingresos_mensuales": [0, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8500, 10000, 12000, 16728],
+      "subsidio_porcentaje_oficial": {
+        "0": 100.0,
+        "1000": 78.4,
+        "2000": 56.8,
+        "3000": 35.2
+      },
+      "nota_oficial": "Valores oficiales del DOF para 0, $1,000, $2,000 y $3,000. En el tramo alto, la tabla del DOF marca 0% de subsidio (se paga el costo total)."
+    },
+
+    "restricciones": [
+      {
+        "titulo": "No puedes venderla, rentarla, prestarla ni traspasarla",
+        "detalle": "Tienes que vivirla tú, de forma permanente, y no puedes usarla para negocios mientras dure el convenio.",
+        "fuente": 20
+      },
+      {
+        "titulo": "Durante hasta 10 años no puedes hacer cambios importantes",
+        "detalle": "Ni ampliaciones ni remodelaciones grandes, salvo que el programa las autorice.",
+        "fuente": null
+      },
+      {
+        "titulo": "Si dejas de pagar, puedes perder la casa",
+        "detalle": "El procedimiento es: notificación, 7 días hábiles para ponerte al corriente, y si no lo haces, rescisión del convenio y recuperación de la vivienda o de los recursos públicos.",
+        "fuente": 21
+      },
+      {
+        "titulo": "Si pierdes la casa, esperas 5 años",
+        "detalle": "Vuelves a poder pedir el subsidio federal solo 5 años después, aunque sigas sin vivienda adecuada.",
+        "fuente": 3
+      },
+      {
+        "titulo": "Pagas durante hasta 30 años",
+        "detalle": "El monto recuperable (30% de tu ingreso) se paga en mensualidades iguales durante hasta 30 años, y a eso se suman las comisiones operativas de la Financiera para el Bienestar.",
+        "fuente": 3
+      },
+      {
+        "titulo": "El modelo y la ubicación los decide el gobierno",
+        "detalle": "Son unidades de unos 60 m² con prototipo fijo. En Yucatán la mayoría serán verticales (departamentos) en régimen de condominio, y en Tizimín el módulo está en la zona Oriente, junto al Periférico.",
+        "fuente": 11
+      },
+      {
+        "titulo": "Solo califica quien gana hasta 2 salarios mínimos",
+        "detalle": "El ingreso familiar no puede ser mayor a 5 UMA (aproximadamente 2 salarios mínimos). Si ganas un poco más, quedas fuera aunque no tengas casa.",
+        "fuente": 3
+      },
+      {
+        "titulo": "Si hay más interesados que casas, hay sorteo",
+        "detalle": "El proceso va por pasos: registro, perfilamiento y visita domiciliaria. Si hay más interesados que viviendas se hace un sorteo, y después vienen la construcción y la entrega. En Tizimín la obra empezó en febrero de 2026 y todavía no hay entregas (agosto de 2026).",
+        "fuente": 3
+      }
+    ],
+
+    "duracion_reglas": [
+      { "nombre": "Pagos mensuales (30% del ingreso)", "anos": 30, "detalle": "Hasta 30 años, más comisiones operativas" },
+      { "nombre": "Modificaciones limitadas", "anos": 10, "detalle": "Hasta 10 años sin cambios importantes sin autorización" },
+      { "nombre": "Garantía por vicios ocultos", "anos": 2, "detalle": "Fianza de 2 años según el acta de término de obra (Anexo 11, RO 2026)" }
+    ],
+
+    "estado_tizimin": {
+      "casas_proyectadas": 866,
+      "obra_iniciada": "2026-02",
+      "entregadas_hasta_agosto_2026": 0,
+      "ubicacion": "Zona Oriente, a un costado del Periférico",
+      "constructora": "CAQO S.A. de C.V. (hermanos Quiroz)",
+      "senalamientos_locales": "Según El Grillo de Yucatán: sin estudios claros de impacto ambiental y obras por asignación directa desde hace más de una década.",
+      "fuente": 15
+    },
+
+    "yucatan": {
+      "meta_sexenio": 50000,
+      "en_construccion": 13834,
+      "inversion_millones": 8275,
+      "predios": 52,
+      "municipios": 36,
+      "viviendas_proyectadas": 46909,
+      "avance_meta_porcentaje": 67,
+      "entregadas_en_estado": "70 a 80 (promedio reportado por Infonavit)",
+      "distribucion_construccion": {
+        "Umán": 5664,
+        "Mérida": 3552,
+        "Kanasín": 2488,
+        "Progreso": 1184,
+        "Tizimín": 866,
+        "Ticul": 80
+      }
+    },
+
+    "nacional": {
+      "meta_sexenio": 1800000,
+      "avance_porcentaje_jun2026": 33.6,
+      "en_construccion": 274000,
+      "contratadas": 604000,
+      "estados_avance_bajo": ["CDMX", "Estado de México", "Jalisco"],
+      "estados_avance_bajo_detalle": "Avance inferior al 10% (El Economista, jun-2026)",
+      "primera_entrega_yucatan": "2026-01-28",
+      "primera_entrega_detalle": "64 viviendas en San Marcos, Mérida (enlace presidencial)"
+    },
+
+    "linea_tiempo": [
+      { "fecha": "2025-02", "tipo": "neutro", "evento": "La Conavi abre la plataforma de pre-registro" },
+      { "fecha": "2025-09-20", "tipo": "neutro", "evento": "Registro presencial del programa en Tizimín" },
+      { "fecha": "2025-11", "tipo": "programa", "evento": "Arrancan los primeros fraccionamientos en Yucatán: San Marcos (Mérida), Girasoles (Kanasín) y Punta Cruz Eco (Umán)" },
+      { "fecha": "2025-12-31", "tipo": "programa", "evento": "Se publican las Reglas de Operación 2026 en el DOF" },
+      { "fecha": "2026-01-28", "tipo": "programa", "evento": "Primera entrega en Yucatán: 64 casas en San Marcos, Mérida" },
+      { "fecha": "2026-02", "tipo": "alerta", "evento": "Inicia la obra en Tizimín, en la zona Oriente junto al Periférico" },
+      { "fecha": "2026-02-11", "tipo": "oferta", "evento": "La SDS hace la consulta pública de Gran Bosques 1 (zona Norte)" },
+      { "fecha": "2026-06-15", "tipo": "programa", "evento": "La Sedatu reporta 33.6% de avance nacional (meta: 1.8 millones de casas)" },
+      { "fecha": "2026-08-23", "tipo": "alerta", "evento": "Corte de este análisis: Tizimín tiene 0 casas entregadas y Gran Bosques ya se vende" }
+    ]
+  },
+
+  "granbosques": {
+    "nombre": "Gran Bosques 1 y 2",
+    "ubicacion": "Zona Norte, Tizimín, Yucatán (tablaje catastral 561, finca San Francisco 1)",
+    "lote_m2": 160,
+    "medidas_lote": "8 m x 20 m",
+    "precio_desde": 288000,
+    "precio_por_m2": 1800,
+    "separacion": 1000,
+    "enganche": 36000,
+    "mensualidad": 5250,
+    "meses": 48,
+    "total_financiado": 288000,
+    "hectareas": 8.05,
+    "lotes_fase1": 232,
+    "area_verde_porcentaje": 15.23,
+    "vialidades_porcentaje": 25.12,
+    "servicios_incluidos": [
+      "Calles pavimentadas (calles blancas)",
+      "Luz aérea a pie de lote",
+      "Agua potable municipal",
+      "Mojoneras (linderos delimitados)",
+      "Escrituración inmediata incluida"
+    ],
+    "promotor": "Jorge Alberto Vales Traconis (exalcalde de Tizimín) y dos socios (primos)",
+    "terreno_comprado_en": "2004, por $153,296 ($1.43 por m²)",
+    "en_venta_desde": "2026-01",
+    "autorizacion_sds": "Fase 1 en proceso: consulta pública realizada 11-18 feb 2026",
+    "desarrollo_previo": "Monte Verde: 256 lotes de inversión autorizados por la SDS, en venta desde 2024 (mismo grupo familiar)",
+
+    "razones_eleccion": [
+      {
+        "titulo": "Los datos se pueden verificar",
+        "detalle": "El expediente completo está en registros públicos: permiso ante la SDS, tablaje catastral 561, consulta pública de febrero de 2026, y los anuncios con precio, medidas y plan de pago. Con 10 minutos de investigación puedes contrastar cada dato.",
+        "fuente": 6
+      },
+      {
+        "titulo": "Ofrecen la información clara",
+        "detalle": "Precio, medidas (8 x 20 m), enganche, mensualidad, meses, servicios y áreas verdes están publicados. En el programa federal, en cambio, la ubicación exacta, el prototipo y la fecha de entrega se saben después de inscribirse.",
+        "fuente": 22
+      },
+      {
+        "titulo": "La cuota es fija",
+        "detalle": "$5,250 durante 48 meses. No sube por inflación, comisiones o cambios en tu salario. En el Bienestar la cuota es el 30% de tu ingreso y el plazo puede llegar a 30 años.",
+        "fuente": 3
+      },
+      {
+        "titulo": "Sale más barato por metro cuadrado",
+        "detalle": "El lote cuesta unos $1,800 por m². Una casa del Bienestar de unos 60 m² a $500,000 o $600,000 equivale a $8,300 o $10,000 por m². La misma vivienda sale 4 o 5 veces más cara por metro cuadrado en el programa.",
+        "fuente": 11
+      },
+      {
+        "titulo": "El vendedor es de la ciudad",
+        "detalle": "Lo impulsan Jorge Alberto Vales Traconis y su familia (fue presidente municipal de Tizimín). Ya tenían en venta otro desarrollo, Monte Verde, 256 lotes autorizados por la SDS desde 2024.",
+        "fuente": 6
+      },
+      {
+        "titulo": "La escritura se firma desde el principio",
+        "detalle": "No es un derecho a una futura casa. Es un predio tuyo, con linderos marcados (mojoneras), luz y agua a pie de lote.",
+        "fuente": 22
+      },
+      {
+        "titulo": "El trámite es sencillo",
+        "detalle": "$1,000 de separación, el enganche, y a pagar. Sin registro federal, sin cédula socioeconómica, sin visita domiciliaria ni sorteo.",
+        "fuente": 22
+      },
+      {
+        "titulo": "Sin límite de salario",
+        "detalle": "No hay tope de ingreso ni requisito de no contar con seguridad social. Cualquier persona puede comprar.",
+        "fuente": 6
+      }
+    ],
+
+    "pros": [
+      { "titulo": "Lote de 160 m² desde $288,000", "detalle": "Equivalente a ~$1,800 por m² en zona Norte de Tizimín." },
+      { "titulo": "Escrituración inmediata incluida", "detalle": "El lote es tuyo desde la firma; no dependes de una obra terminada." },
+      { "titulo": "Facilidades de pago de 4 años", "detalle": "$36,000 de enganche + $5,250 mensuales x 48 meses; sin plazo de 30 años." },
+      { "titulo": "Servicios completos en el desarrollo", "detalle": "Calles pavimentadas, luz a pie de lote, agua municipal y mojoneras." },
+      { "titulo": "15.23% de áreas verdes", "detalle": "Aprobado en el expediente oficial ante la SDS del estado." },
+      { "titulo": "Construyes lo que quieras, cuando quieras", "detalle": "Diseño, tamaño y momento de construcción a tu criterio; sin prototipo fijo." },
+      { "titulo": "Sin sorteo ni lista de espera", "detalle": "Lotes en venta desde enero de 2026 con asesores autorizados." },
+      { "titulo": "Zona Norte en crecimiento", "detalle": "Una de las áreas con mayor proyección urbana y de plusvalía de Tizimín." },
+      { "titulo": "Sin tope de ingreso", "detalle": "No hay límite salarial ni requisito de carecer de seguridad social." },
+      { "titulo": "Patrimonio inmediato e invertible", "detalle": "Lote escriturado: se puede vender, heredar o desarrollar a tu ritmo." }
+    ],
+
+    "contras_suaves": [
+      { "titulo": "Permiso de construcción a cargo del comprador", "detalle": "Como es propio de los lotes de inversión, cada propietario tramita su permiso." },
+      { "titulo": "Autorización de fase 1 en proceso", "detalle": "La SDS realizó la consulta pública en febrero de 2026; el trámite continúa." },
+      { "titulo": "Promotor con trayectoria local", "detalle": "Impulsado por una familia con amplia experiencia en desarrollo inmobiliario y gobierno local (el promotor fue presidente municipal de Tizimín)." }
+    ]
+  },
+
+  "simulador": {
+    "explicacion": "Comparación de costo total a 30 años. Bienestar: mensualidad = 30% del ingreso, hasta 360 meses, costo referencial configurable. Gran Bosques: enganche + 48 mensualidades + construcción estimada (slider).",
+    "costo_construccion_m2_minimo": 8000,
+    "costo_construccion_m2_maximo": 15000,
+    "costo_construccion_m2_defecto": 11000,
+    "metros_cuadrados_construccion_defecto": 60
+  },
+
+  "fuentes": [
+    { "id": 1, "titulo": "Programa de Vivienda para el Bienestar (sitio oficial)", "medio": "viviendabienestar.gob.mx", "url": "https://viviendabienestar.gob.mx/" },
+    { "id": 2, "titulo": "Conavi: Programa de Vivienda para el Bienestar (requisitos)", "medio": "gob.mx", "url": "https://www.gob.mx/conavi/acciones-y-programas/programa-de-vivienda-para-el-bienestar-2025" },
+    { "id": 3, "titulo": "Reglas de Operación del Programa de Vivienda Social 2026 + Convocatoria PVB + Anexo 10 (tabla de pagos)", "medio": "Diario Oficial de la Federación (SEDATU/Conavi, 31-dic-2025)", "url": "https://sidof.segob.gob.mx/notas/5777677", "url_anexo": "https://www.dof.gob.mx/2026/SEDATU/Anexo_del_Acuerdo_del_Programa_de_Vivienda_Social.pdf" },
+    { "id": 4, "titulo": "Viviendas del Bienestar en Yucatán: fechas, municipios, 13,834 en construcción (866 en Tizimín)", "medio": "Tus Buenas Noticias, 03-dic-2025", "url": "https://www.tusbuenasnoticias.com/noticias/mexico/2025/12/03/54114-viviendas-del-bienestar-en-yucatan-fechas-en-que-entregaran-y-como-son" },
+    { "id": 5, "titulo": "Vivienda para el Bienestar en Yucatán: cuántas casas se entregarán y dónde", "medio": "Por Esto!, 25-nov-2025", "url": "https://www.poresto.com/yucatan/2025/11/25/vivienda-para-el-bienestar-en-yucatan-cuantas-casas-se-entregaran-y-donde-se-ubicaran.html" },
+    { "id": 6, "titulo": "Exalcalde de Tizimín pide permiso para Gran Bosques 1 (232 lotes, 8.05 ha, áreas verdes, $288,000)", "medio": "Yucatán.com.mx, 11-feb-2026", "url": "https://www.yucatan.com.mx/merida/2026/02/11/exalcalde-de-tizimin-pide-permiso-para-otro-plan-de-lotes-de-inversion-ya-en-venta.html" },
+    { "id": 7, "titulo": "Exalcalde de Tizimín busca nuevo proyecto de lotes de inversión", "medio": "Consultamont, 11-feb-2026", "url": "https://consultamonterrey.mx/estados/exalcalde-tizimin-nuevo-proyecto-lotes-inversion/" },
+    { "id": 8, "titulo": "Vivienda para el Bienestar: avance de 33.6% en su meta (1.8M)", "medio": "La Jornada, 15-jun-2026", "url": "https://www.jornada.com.mx/noticia/2026/06/15/politica/vivienda-para-el-bienestar-lleva-avance-de-336-en-su-meta-de-construir-18-millones-de-casas" },
+    { "id": 9, "titulo": "Estados con menor construcción de Vivienda Bienestar (CDMX, Edomex, Jalisco <10%)", "medio": "El Economista, 17-jun-2026", "url": "https://www.eleconomista.com.mx/econohabitat/vivienda-bienestar-son-estados-menor-construccion-proyectos-20260617-818863.html" },
+    { "id": 10, "titulo": "Vivienda para el Bienestar avanza 67% en Yucatán (52 predios, 46,909 viviendas)", "medio": "Gobierno de Yucatán", "url": "https://www.yucatan.gob.mx/saladeprensa/ver_nota.php?id=11267" },
+    { "id": 11, "titulo": "Primeras viviendas en Mérida, Kanasín y Maní; precios $500-600 mil; mayoría verticales; 60 m²", "medio": "Desde el Balcon, 24-jul-2025", "url": "https://www.desdeelbalcon.com/balcon/en-diciembre-entregaran-viviendas-del-bienestar/" },
+    { "id": 12, "titulo": "Sheinbaum entrega las primeras 64 viviendas del Infonavit en Mérida (28-ene-2026)", "medio": "Presidencia de la República", "url": "https://www.gob.mx/presidencia/prensa/vivienda-para-el-bienestar-presidenta-claudia-sheinbaum-entrega-las-primeras-64-viviendas-del-infonavit-en-merida-yucatan" },
+    { "id": 13, "titulo": "Precio Vivienda del Bienestar Yucatán: 600 mil pesos, 0% de interés", "medio": "Yucatán.com.mx, 04-sep-2025", "url": "https://www.yucatan.com.mx/merida/2025/09/04/precio-vivienda-del-bienestar-yucatan-2025.html" },
+    { "id": 14, "titulo": "Vivienda Bienestar 2026: tope $630,000, mensualidades desde $2,500 (máx. 30% del ingreso)", "medio": "NotiBienestar, 24-jul-2026", "url": "https://notibienestar.com.mx/vivienda-bienestar-registro-y-requisitos/" },
+    { "id": 15, "titulo": "CAQO S.A. de C.V. construye casas del bienestar en Tizimín (zona Oriente, junto al Periférico); señalamientos", "medio": "El Grillo de Yucatán, 12-may-2026", "url": "https://grillodeyucatan.com/2026/05/12/carabobo-y-el-patroncito-ahora-saquean-al-infonavit-hacen-casas-del-bienestar-en-tizimin/" },
+    { "id": 16, "titulo": "Ayuntamiento de Tizimín: 'Viviendas del Bienestar, un proyecto que va tomando forma en Tizimín'", "medio": "Facebook oficial del Ayuntamiento", "url": "https://www.facebook.com/ayuntamientotizimin/posts/viviendas-del-bienestar-un-proyecto-que-va-tomando-forma-en-tizim%C3%ADnla-tarde-de-e/122161236788494209/" },
+    { "id": 17, "titulo": "Prevén aumento en oferta de casas de interés social en Yucatán (70-80 entregadas; Tizimín 'esperado')", "medio": "SIPSIP, 2026", "url": "https://sipse.com/novedades-yucatan/preven-aumento-en-oferta-de-casas-de-interes-social-en-yucatan-506047.html" },
+    { "id": 18, "titulo": "Vivienda para el Bienestar: ¿dónde están las casas que se entregarán en Yucatán? (distribución por municipio)", "medio": "Heraldo de México Yucatán, 26-nov-2025", "url": "https://yucatan.heraldodemexico.com.mx/tendencias/2025/11/26/vivienda-para-el-bienestar-donde-estan-las-casas-que-se-entregaran-en-yucatan-3155.html" },
+    { "id": 19, "titulo": "Prerregistro Vivienda del Bienestar Yucatán 2026: cómo hacerlo", "medio": "Yucatán.com.mx, 19-feb-2026", "url": "https://www.yucatan.com.mx/merida/2026/02/19/vivienda-del-bienestar-yucatan-2026-como-hacer-el-prerregistro-en-linea-paso-a-paso.html" },
+    { "id": 20, "titulo": "¿Hay restricciones para vender o rentar una casa del Bienestar? (RO 2026 + Manual)", "medio": "El Sol de Zamora / OEM, 31-jul-2026", "url": "https://oem.com.mx/elsoldezamora/local/hay-restricciones-para-vender-o-rentar-una-casa-del-bienestar-31384795" },
+    { "id": 21, "titulo": "¿Qué pasa si dejas de pagar tu casa del Bienestar?", "medio": "El Sol de Zamora / OEM, 02-ago-2026", "url": "https://oem.com.mx/elsoldezamora/finanzas/que-pasa-si-dejas-de-pagar-tu-casa-del-bienestar-esto-es-lo-que-podria-ocurrir-31407171" },
+    { "id": 22, "titulo": "Terreno en venta Gran Bosques 1/2: 160 m², $288,000, enganche $36,000, $5,250 x 48, escrituración inmediata", "medio": "Bienes Raíces Pablo Arceo (Facebook), 2026", "url": "https://www.facebook.com/61574210030375/posts/%EF%B8%8F-terreno-en-venta-en-gran-bosques-12-zona-norte-tizim%C3%ADnmedidas-8m-x-20m-160m%C2%B2se/122167226036807001/" },
+    { "id": 23, "titulo": "Gran Bosques 2 Zona Norte Tizimín: lote con $1,000, escritura sin costo extra, calles blancas", "medio": "Grupo de Facebook", "url": "https://www.facebook.com/groups/1848495615392332/posts/4424542064454328" }
+  ]
+}

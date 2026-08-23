@@ -1,0 +1,665 @@
+﻿
+==================== VIVIENDA ADECUADA / CONDOMINIO (def) (line 1582) ====================
+L1557: Vivienda edificada con sistemas constructivos tradicionales*!: Corresponde a aquellas
+L1558: viviendas cuyos elementos constructivos son a base de materiales tradicionales o regionales, tales
+L1559: como: muros de tierra, barro cocido, madera, bajareque, entre otros; y cubiertas como madera,
+L1560: palma, teja, terrado, entre otras.
+L1561: 
+L1562: Vivienda en Conjunto habitacional: Edificaciones construidas, en desarrollos horizontales
+L1563: o verticales, en las que habitan tres o mßs hogares, previstas a constituir en rÚgimen de propiedad
+L1564: en condominio o copropiedad y que cumplen con los criterios de vivienda adecuada, establecidos
+L1565: por la Comisi¾n; asÝ como la normativa aplicable.
+L1566: 
+L1567: Vivienda en uso: Vivienda terminada, en segunda o posterior transmisi¾n, individual o en
+L1568: conjunto, ubicada fuera de zonas de riesgo, realizada por terceros, que cumpla con las necesidades
+L1569: establecidas por la reglamentaci¾n local correspondiente de densidad, superficie construida,
+L1570: seguridad estructural, instalaciones, servicios, ßreas de uso com·n, entre otros, establecidos por la
+L1571: reglamentaci¾n local correspondiente.
+L1572: 
+L1573: Vivienda en uso para reubicaci¾n: Vivienda terminada, en segunda o posterior
+L1574: transmisi¾n, individual o en conjunto, ubicada fuera de zonas de riesgo, realizada por terceros, que
+L1575: cumpla con las necesidades establecidas por la reglamentaci¾n local correspondiente de densidad,
+L1576: superficie construida, seguridad estructural, instalaciones, servicios, ßreas de uso com·n, entre
+L1577: otros, establecidos por la reglamentaci¾n local correspondiente. En cumplimiento del desplazamiento
+L1578: de las personas beneficiarias derivado de la necesidad de reubicar a las personas beneficiarias por
+L1579: distintas situaciones.
+L1580: 
+L1581: Vivienda nueva: Es la vivienda por iniciar, en proceso o terminada que nunca ha sido
+L1582: habitada y que cumple con los criterios de vivienda adecuada establecidos por la Comisi¾n.
+L1583: 
+L1584: Vivienda nueva para reubicaci¾n: Es la vivienda por iniciar, en proceso o terminada que
+L1585: nunca ha sido habitada y que cumple con los criterios de vivienda adecuada establecidos por la
+L1586: Comisi¾n para cumplir con el desplazamiento de las personas beneficiarias derivado de la necesidad
+L1587: de reubicarlas por distintas razones.
+L1588: 
+L1589: Vivienda sustentable: Espacio habitable que desde su dise±o arquitect¾nico considera las
+L1590: necesidades fundamentales de las personas asÝ como su contexto cultural, natural y social, que
+L1591: disminuye las emisiones de Gases Efecto Invernadero e impacto negativo producido hacia el medio
+L1592: ambiente, considera el uso eficiente de los recursos disponibles, no genera costos extraordinarios
+L1593: durante su ciclo de vida ya que considera sistemas eficientes de agua y energÝa lo cual proporciona
+L1594: bienestar a sus habitantes y un ahorro econ¾mico familiar?2,
+L1595: 
+L1596: Se integran las viviendas de los programas NAMA, Ecocasa, Laif, NAMA Facility, entre otros.
+L1597: 
+L1598: 30 Conavi, 2020. Basada en la Ley Federal Sobre Monumentos y Zonas Arqueol¾gicos, ArtÝsticos e Hist¾ricos, 2018. Disponible en
+L1599: http://www.diputados.gob.mx/LeyesBiblio/pdf/131_160218.pdf
+L1600: 
+L1601: 31 Conavi, 2020. Basada en la Ley Federal Sobre Monumentos y Zonas Arqueol¾gicos, ArtÝsticos e Hist¾ricos, 2018. Disponible en
+L1602: 
+L1603: http://www.diputados.gob.mx/LeyesBiblio/pdf/131_160218.pdf
+L1604: 
+L1605: ConavÝ, 2020; Ley de Vivienda, Conavi, 2020; Ley de Vivienda, 100 Compromisos para el 2? piso de la Transformaci¾n; Conavi C¾digo de
+L1606: Edificaci¾n de Vivienda 2017; Conavi C¾digo de Edificaci¾n de Vivienda 2017.
+
+==================== REGLA DECIMA CAUSAS INCUMPLIMIENTO (line 2152) ====================
+L2132: j) En todos los casos la persona solicitante deberß cumplir con todos los requisitos documentales
+L2133: establecidos en el Anexo 2.
+L2134: 
+L2135: CAP═TULO V ) .
+L2136: DE LAS CAUSAS DE INCUMPLIMIENTO, RETENCIËN, SUSPENSIËN Y/O REDUCCIËN DE
+L2137: RECURSOS
+L2138: 
+L2139: D╔CIMA.- En caso de incumplimiento por parte de las personas beneficiarias se podrÝa derivar en
+L2140: la retenci¾n, la suspensi¾n y/o reducci¾n de los recursos, incluso en la devoluci¾n de los mismos.
+L2141: Son causas de incumplimiento las siguientes:
+L2142: 
+L2143: a) Destinar el subsidio para fines distintos a los establecidos en las presentes Reglas de
+L2144: Operaci¾n, asÝ como, en el Convenio de Adhesi¾n respectivo.
+L2145: 
+L2146: b) Impedir los trabajos de verificaci¾n y seguimiento, que requiera la Comisi¾n o alg·n
+L2147: ¾rgano fiscalizador.
+L2148: 
+L2149: Cc) Negarse a suscribir instrumentos jurÝdicos necesarios para llevar a cabo la acci¾n de
+L2150: vivienda.
+L2151: 
+L2152: d) El incumplimiento de alg·n punto se±alado en la regla NOVENA, fracci¾n II "Obligaciones
+L2153: de las personas beneficiarias".
+L2154: 
+L2155: ISS
+L2156: HAS IË: >
+L2157: hi SENOS
+L2158: 
+L2159: SS
+L2160: 
+L2161: 
+L2162: 
+L2163: ===PAGE 33===
+L2164: Desarrollo Territorial ' SES Conavi
+L2165: 
+L2166: ôSecretarÝa de Desarrollo Agrario, Territorial y Urbano. Comisi¾n Mariana de Yin
+L2167: 
+L2168: e) Aquellas que determine la Comisi¾n por ser contrarias a las presentes Reglas de
+L2169: Operaci¾n y/o al Convenio de Adhesi¾n.
+L2170: 
+L2171: Para la correcta ejecuci¾n de las intervenciones habitacionales, deberß existir en todos los
+L2172: procesos, cooperaci¾n y corresponsabilidad entre Gobierno, las personas beneficiarias, y en su caso,
+L2173: demßs actores que tengan injerencia en los mismos.
+L2174: 
+L2175: Cuando la persona beneficiaria administre la totalidad del recurso destinado a los trabajos
+L2176: de intervenci¾n de vivienda, Ústa serß responsable de la correcta ejecuci¾n para los fines
+L2177: autorizados.
+L2178: 
+L2179: Se tendrß por aplicado el recurso, cuando la persona beneficiaria lo compruebe
+L2180: fehacientemente, de acuerdo con lo establecido en el Manual de Operaci¾n aplicable.
+L2181: 
+L2182: Ante la existencia de incumplimiento, se requerirß a la persona beneficiaria para que, dentro
+L2183: del plazo de siete dÝas hßbiles siguientes, contados a partir de la fecha en que reciba la notificaci¾n
+L2184: por escrito por parte de la Comisi¾n, manifieste lo que a su derecho convenga y, en su caso, realice
+L2185: las gestiones necesarias a efecto de subsanar su incumplimiento.
+L2186: 
+L2187: En caso de que la persona beneficiaria se niegue a suscribir instrumentos jurÝdicos
+L2188: necesarios, se procederß a la cancelaci¾n del subsidio.
+L2189: 
+L2190: De subsistir el incumplimiento, la Comisi¾n, con base en el soporte documental adecuado,
+L2191: procederß a la rescisi¾n del Convenio de Adhesi¾n del subsidio.
+L2192: 
+L2193: Se procederß a la rescisi¾n del subsidio ante el ComitÚ de Financiamiento de la Comisi¾n
+L2194: Nacional de Vivienda y se procederß a la recuperaci¾n de los recursos no liberados, por lo que se
+L2195: considerarß atendida a la persona beneficiaria con el recurso ministrado al momento de la rescisi¾n.
+L2196: La persona beneficiaria serß notificada de la rescisi¾n del subsidio, asÝ como los motivos de dicha
+L2197: decisi¾n.
+L2198: 
+L2199: La solicitud de devoluci¾n de los recursos del subsidio se realizarß en los casos donde
+L2200: participen, Entidades Ejecutoras, Organismos Ejecutores de Obra y Organismos Ejecutores de Obra
+L2201: Patrimoniales como responsables de la ejecuci¾n de la obra durante el proceso de intervenci¾n.
+L2202: 
+L2203: En todos los supuestos de devoluci¾n, se adicionarßn las cargas financieras
+L2204: correspondientes, conforme a lo establecido por las autoridades hacendarias federales. Dicha
+L2205: devoluci¾n y reembolso se harß mediante los mecanismos y plazos que determine la Comisi¾n, en
+L2206: los Manuales de Operaci¾n, asÝ como las disposiciones establecidas por la TESOFE, el cual puede
+L2207: consultarse a travÚs de la pßgina de internet:
+L2208: 
+L2209: https://www.gob.mx/conavi/acciones-y-programas/s177-programa-de-vivienda-social-pvs
+L2210: 
+L2211: Lo anterior, con independencia de las responsabilidades civiles, penales o de cualquier otra
+
+==================== 5 ANOS SUBSIDIO (line 2232) ====================
+L2217: Tratßndose de recursos del subsidio provenientes de un ejercicio fiscal diferente al corriente,
+L2218: la Comisi¾n procederß a su reintegro a la TESOFE.
+L2219: 
+L2220: En caso contrario, priorizando el principio pro hominem contenido en la CEPUM y los
+L2221: tratados internacionales en materia de Derechos Humanos y, la situaci¾n de vulnerabilidad que las
+L2222: 
+L2223: 
+L2224: 
+L2225: ===PAGE 34===
+L2226: ; Desarrollo Territorial 2% Conavi
+L2227: 
+L2228: SecretarÝa de Desarrollo Agrario, Territorial y Urbano la de Videots
+L2229: 
+L2230: hicieron acreedoras del subsidio federal; la persona ejecutora del gasto aplicarß los procesos
+L2231: establecidos en los Manuales correspondientes; asÝ como, serß causa de exclusi¾n y ·nicamente
+L2232: volverß a ser sujeta de subsidio federal para vivienda en la Comisi¾n durante los 5 a±os posteriores
+L2233: al otorgamiento, aun cuando no cuente con una vivienda adecuada.
+L2234: 
+L2235: . CAP═TULO VI
+L2236: PADRËN DE PERSONAS BENEFICIARIAS DEL PROGRAMA
+L2237: 
+L2238: D╔CIMA PRIMERA.- La Comisi¾n (y las ┴reas Responsables de Ústa, cuando aplique), deberßn
+L2239: apegarse a lo establecido en materia de padrones de personas beneficiarias por la SecretarÝa
+L2240: Anticorrupci¾n y Buen Gobierno y la SecretarÝa de Bienestar.
+L2241: 
+L2242: Para personas fÝsicas, la CURP serß el identificador principal para la conformaci¾n del
+L2243: registro de los padrones de personas beneficiarias de la SecretarÝa, por lo que se deberß solicitar e
+L2244: incluir en el momento del levantamiento del instrumento de informaci¾n socioecon¾mica que
+L2245: corresponda, sin que la ausencia de la CURP sea una condicionante para la aplicaci¾n del
+L2246: instrumento, ni tampoco para la incorporaci¾n o el otorgamiento de los apoyos. En este sentido, la
+
+==================== ESQUEMA COFINANCIAMIENTO 30% (line 2566) ====================
+L2526: 
+L2527: En los casos en que el o los predios para reubicaci¾n sean aportados por el gobierno estatal
+L2528: o municipal o por alg·n otro actor de los sectores social o privado, deben estar fuera de zona de
+L2529: riesgo no mitigable y ser aptos para la urbanizaci¾n y preferentemente deben estar libres de
+L2530: gravamen, contar con los servicios de agua potable, drenaje sanitario y energÝa elÚctrica o
+L2531: 
+L2532: 
+L2533: 
+L2534: ===PAGE 39===
+L2535: Desarrollo Territorial | SS Conavi
+L2536: 
+L2537: ESTA secretarÝa de Desarrollo Agrario, Territorial y Urbano. Comisi¾n Nactonat de Vadends
+L2538: 
+L2539: equivalentes, asÝ como contar con el uso de suelo de acuerdo con los ordenamientos territoriales
+L2540: aplicables.
+L2541: 
+L2542: Para esta modalidad, el apoyo puede considerarse en los siguientes esquemas; Subsidio
+L2543: 100% Conavi, cofinanciamiento sin crÚdito y Vivienda para el Bienestar.
+L2544: 
+L2545: D) RECONSTRUCCIËN DE VIVIENDA
+L2546: 
+L2547: Se refiere a la modalidad con acciones de vivienda, orientada a recuperar o mejorar las
+L2548: condiciones de la vivienda que prevalecÝan antes de sufrir los efectos producidos por un fen¾meno
+L2549: perturbador o riesgo mitigable. Este proceso puede incluir rehabilitaci¾n de vivienda con valor
+L2550: patrimonial, rehabilitaci¾n de vivienda edificada con sistemas tradicionales, reconstrucci¾n parcial de
+L2551: vivienda, reconstrucci¾n total de vivienda, con lo que se busca la reducci¾n de los riesgos existentes,
+L2552: asegurando no generar nuevos riesgos.
+L2553: 
+L2554: Para esta modalidad, el apoyo puede ser en esquema Subsidio 100% Conavi o en
+L2555: cofinanciamiento sin crÚdito.
+L2556: 
+L2557: E) MEJORAMIENTO INTEGRAL SUSTENTABLE
+L2558: 
+L2559: Modalidad operada en el esquema de cofinanciamiento con crÚdito, de manera conjunta con
+L2560: la entidad ejecutora FIDE, que tiene por objetivo mejorar de manera integral las viviendas existentes
+L2561: mediante acciones directas a la envolvente tÚrmica de la vivienda y sustituci¾n o incorporaci¾n de
+L2562: ecotecnologÝas que contribuyan a reducir el gasto de familias de bajos ingresos, por concepto de
+L2563: gas y electricidad.
+L2564: 
+L2565: Esta modalidad aplica independiente a otro tipo de intervenci¾n de vivienda. El esquema de
+L2566: operaci¾n contempla hasta 30% de subsidio federal aportado por la Comisi¾n, 10% de subsidio
+L2567: federal aportado por la SENER a travÚs del FOTEASE, hasta 30% de ahorro previo de la persona
+L2568: beneficiaria y hasta 65% de financiamiento otorgado por la entidad ejecutora.
+L2569: 
+L2570: F) MEJORAMIENTO DE UNIDADES HABITACIONALES
+L2571: 
+L2572: Consiste en apoyar la realizaci¾n de obras para habilitar o rehabilitar las ßreas y bienes de
+L2573: uso com·n que se encuentran en las unidades y desarrollos habitacionales con deterioro o
+L2574: inseguridad, considerando los requerimientos de dise±o para personas con discapacidad que
+L2575: brinden accesibilidad; con la finalidad de mejorar el funcionamiento, rehabilitar su imagen, evitar su
+L2576: deterioro y prolongar su vida ·til. Se apoyarß la realizaci¾n de acciones de mantenimiento y, en su
+L2577: caso, reforzamiento de instalaciones generales y ßreas comunes.
+L2578: 
+L2579: Serßn intervenidas unidades habitacionales de interÚs social, determinadas conforme a la
+L2580: legislaci¾n local que corresponda, que presenten un deterioro fÝsico evidente o un requerimiento
+L2581: urgente.
+L2582: 
+L2583: Para esta modalidad, el apoyo puede ser en esquema Subsidio 100% Conavi o en
+L2584: cofinanciamiento sin crÚdito.
+L2585: 
+L2586: L═NEAS DE APOYO: Se dividen en 13 lÝneas de apoyo de intervenci¾n a la vivienda ademßs de 11
+L2587: lÝneas de apoyo complementarias.
+L2588: 
+L2589: 1. L═NEAS DE APOYO DE INTERVENCIËN A LA VIVIENDA:
+L2590: 
+L2591: a) Adquisici¾n de Suelo. La Comisi¾n podrß otorgar un subsidio para adquirir una superficie de
+L2592: suelo destinada a la producci¾n de vivienda, misma que deberß cumplir con la legislaci¾n local
+L2593: 
+L2594: 
+L2595: 
+L2596: ===PAGE 40===
+L2597: ; Desarrollo Territorial | SS Conavi
+L2598: 
+L2599: SecretarÝa de Desarrollo Agrario, territorial y Urbano Comisi¾n Nocianal de Viena
+L2600: 
+L2601: vigente, que se encuentre fuera de zonas de riesgo no mitigable y preferentemente con acceso a
+L2602: servicios bßsicos, considerando la escrituraci¾n e individualizaci¾n en su caso.
+L2603: 
+L2604: En caso de aplicar esta lÝnea de apoyo se deberß presentar ante el ComitÚ de Suelo, el cual
+L2605: someterß a aprobaci¾n, la viabilidad de los suelos que se propongan para los proyectos de
+L2606: intervenci¾n, en funci¾n a su cumplimiento con la opini¾n o dictamen jurÝdico, social, tÚcnico,
+L2607: financiero, complementando posteriormente con la opini¾n o dictamen de riesgos emitidos por
+L2608: protecci¾n civil.
+L2609: 
+L2610: b) Adquisici¾n de Vivienda Nueva. La Comisi¾n podrß otorgar subsidio con el prop¾sito de adquirir
+L2611: vivienda terminada y/o en proceso de construcci¾n, individual o en conjunto, fuera de zonas de riesgo
+L2612: no mitigable, que nunca ha sido ocupada, realizada por terceros, en un proceso ·nico de edificaci¾n,
+L2613: que cumpla con las necesidades como pueden ser: densidad, superficie construida, seguridad
+L2614: estructural, instalaciones, servicios, ßreas de uso com·n (cuando se ubica en conjunto), certeza
+L2615: jurÝdica, entre otros, establecidos por la reglamentaci¾n local correspondiente.
+L2616: 
+L2617: Para la modalidad de Reubicaci¾n de vivienda, esta lÝnea de apoyo aplicarß para la poblaci¾n
+L2618: cuya vivienda se localiza en zonas de riesgo no mitigable, si se trata de un proyecto prioritario o
+L2619: estratÚgico de gobierno, y cuando se ubica en restricciones territoriales de acuerdo con los
+L2620: instrumentos normativos aplicables.
+L2621: 
+L2622: En los casos de adquisici¾n de vivienda nueva para reubicaci¾n aplican los esquemas
+L2623: Subsidio 100% Conavi, cofinanciamiento sin crÚdito y Vivienda para el Bienestar.
+L2624: 
+L2625: c) Adquisici¾n de Vivienda en uso. La Comisi¾n podrß otorgar subsidio con el prop¾sito de adquirir
+
+==================== CONDOMINIO 25 UMA (line 3162) ====================
+L3137: 
+L3138: 
+L3139: ===PAGE 48===
+L3140: ; Desarrollo Territorial $2 Conavi
+L3141: 
+L3142: 2 sectaria de Desaroo Agrario Tercia y Vibano 1 AS cacao raconodevisenta
+L3143: 
+L3144: L═NEAS DE
+L3145: MODA A ERVENCIËN A MONTO EN UNIDAD DE MEDIDA Y ACTUALIZACIËN (UMA) MENSUAL VIGENTE
+L3146: LA VIVIENDA
+L3147: 
+L3148: Rehabilitaci¾n
+L3149: de Vivienda
+L3150: edificada con | En el esquema de Subsidio 100% ConavÝ y cofinanciamiento sin crÚdito se podrß otorgar un monto de
+L3151: sistemas subsidio de hasta 75 veces el valor de la UMA mensual vigente.
+L3152: constructivos
+L3153: tradicionales
+L3154: 
+L3155: reconstrucci¾n En el esquema de Subsidio 100% Conavi y cofinanciamiento sin crÚdito se podrß otorgar un monto de
+L3156: Vivienda subsidio de hasta 50 veces el valor de la UMA mensual vigente.
+L3157: Reconstrucci¾n En el esquema de Subsidio 100% Conavi y cofinanciamiento sin crÚdito se podrß otorgar un monto de
+L3158: Vivienda subsidio de hasta 100 veces el valor de la UMA mensual vigente.
+L3159: MEJORA-
+L3160: 
+L3161: MIENTO Mejoramiento | En el esquema cofinanciamiento con crÚdito, el subsidio federal se otorgarß para proyectos con valor
+L3162: INTEGRAL sustentable de | de hasta de 25 veces el valor de la UMA mensual vigente, en los cuales se podrß otorgar hasta 30%
+L3163: SUSTENT- la vivienda. | de subsidio respecto del valor de la intervenci¾n.
+L3164: 
+L3165: ABLE
+L3166: MEJORA- imi
+L3167: MIENTO Mantenimiento
+L3168: DE Instalaciones | En el esquema de Subsidio 100% Conavi y cofinanciamiento sin crÚdito se podrß otorgar un monto de
+L3169: generales y | subsidio de hasta 4 veces el valor de la UMA mensual vigente.
+L3170: UNIDADES ßreas
+L3171: HABITACIO-
+L3172: NALES comunes
+L3173: L═NEAS
+L3174: COMPLEMENTARIAS MONTO EN UNIDAD DE MEDIDA Y ACTUALIZACIËN (UMA) MENSUAL VIGENTE
+L3175: Accesibilidad Hasta 13 veces el valor de la UMA mensual vigente.
+L3176: Demolici¾n y
+L3177: 
+L3178: Desmantelamiento Hasta 17 veces el valor de la UMA mensual vigente.
+L3179: 
+L3180: Espacio Auxiliar Productivo | Hasta 25 veces el valor de la UMA mensual vigente.
+L3181: Reforzamiento Estructural
+L3182: 
+L3183: Hasta 30 veces el valor de la UMA mensual vigente.
+L3184: 
+L3185: de la vivienda
+L3186: 
+L3187: Obra preventiva Hasta 30 veces el valor de la UMA mensual vigente.
+L3188: Estudios y dictßmenes Hasta 20 veces el valor de la UMA mensual vigente.
+L3189: Suministro y acarreo de .
+L3190: materiales Hasta 20 veces el valor de la UNA mensual vigente.
+L3191: 
+L3192: Hasta 20 veces el valor de la UMA mensual vigente.
+L3193: 
+L3194: Para los casos de edificaci¾n de vivienda en conjunto, en aquellos casos con rÚgimen de
+L3195: propiedad en condominio o lote familiar en los que existan mßs de tres viviendas, se
+L3196: podrß otorgar subsidio complementario hasta por 10 veces el valor de la UMA mensual
+L3197: vigente por vivienda, que la sumatoria de los recursos permita brindar una mejor soluci¾n
+L3198: 
+L3199: Sustentabilidad
+L3200: 
+L3201: en conjunto.
+
+==================== CONVENIO ADQUISICION (line 4124) ====================
+L4114: 
+L4115: 
+L4116: ===PAGE 63===
+L4117: Desarrollo Territorial 2% Conavi
+L4118: 
+L4119: SecretarÝa de Dexarrollo Agrarto, Territoria!y Urbano. CarisnPlactonal de Viste
+L4120: 
+L4121: f) Firma Convenio de Adquisici¾n entre la Persona Beneficiaria, el Promitente
+L4122: Vendedor y la Comisi¾n
+L4123: 
+L4124: A travÚs de dicho Convenio de Adquisici¾n, se establece la promesa de compraventa
+L4125: respecto del suelo, la vivienda nueva o en uso, a favor de la persona beneficiaria, a la cual, le fue
+L4126: aprobado un subsidio a travÚs del ComitÚ de Financiamiento.
+L4127: 
+L4128: Este instrumento detalla, entre otras disposiciones, las condiciones de la operaci¾n,
+L4129: incluyendo:
+L4130: 
+L4131: 1. El precio de venta.
+L4132: 
+L4133: 2. La forma de pago.
+L4134: 
+L4135: 3. Los gastos, derechos, honorarios e impuestos correspondientes.
+L4136: 
+L4137: 4. La entrega de la posesi¾n y recepci¾n del inmueble.
+L4138: 
+L4139: La formalizaci¾n mediante la firma de la escritura p·blica respectiva.
+L4140: 
+L4141: Lo anterior, conforme al Manual de Operaci¾n para la Adquisici¾n de Suelo y Vivienda Nueva
+L4142: o en Uso del Programa de Vivienda Social de la Comisi¾n Nacional de Vivienda.
+L4143: 
+L4144: 9) Supervisi¾n externa
+L4145: 
+L4146: La supervisi¾n serß la encargada de vigilar e informar a la Comisi¾n sobre el cumplimiento
+L4147: de la obra de acuerdo con lo establecido en los "Lineamientos para la Operaci¾n de la Supervisi¾n
+L4148: de Obra de la Comisi¾n". La supervisi¾n tiene la obligaci¾n de emitir el reporte de verificaci¾n de
+
+==================== INCUMPLIMIENTO OBLIGACIONES (line 4719) ====================
+L4704: i) Solicitud del subsidio. Las y los representantes de entidades federales, estatales, municipales y
+L4705: Entidades Ejecutoras, solicitarßn a la Comisi¾n, el subsidio conforme a la informaci¾n
+L4706: proporcionada por la persona solicitante del subsidio federal.
+L4707: 
+L4708: En caso de que exista un padr¾n de posibles personas beneficiarias la solicitud del subsidio
+L4709: se realizarß posterior a lo se±alado en el inciso f) de este apartado.
+L4710: 
+L4711: j) Entrega del subsidio. La Comisi¾n enviarß, a travÚs de una entidad financiera, los recursos
+L4712: procedentes a la persona beneficiaria, Entidad Ejecutora, entidades federales, estatales y
+L4713: municipales. La Comisi¾n entregarß en los anteriores tÚrminos los recursos a los actores
+L4714: correspondientes, considerando para ello los dÝas y horas hßbiles bancarios.
+L4715: 
+L4716: k) Acompa±amiento de la aplicaci¾n del subsidio. Los actores mencionados vigilarßn el
+L4717: cumplimiento de los requisitos y de la aplicaci¾n del subsidio federal de este Programa para los
+L4718: fines solicitados y coadyuvarß con lo que al efecto establecen las presentes Reglas de
+L4719: Operaci¾n para el caso de incumplimiento de las obligaciones de la persona beneficiaria,
+L4720: asumiendo, en su caso, las responsabilidades civiles, administrativas o penales que resultaren
+L4721: derivadas de sus acciones u omisiones.
+L4722: 
+L4723: I) Verificaci¾n TÚcnica. La Comisi¾n, a travÚs de la verificadora de obra, constatarß la calidad de
+L4724: las acciones y el correcto uso de los recursos, de conformidad con lo siguiente:
+L4725: 
+L4726: i. Tener total conocimiento del proyecto y presupuesto, con el fin de contar con elementos
+L4727: suficientes que le permitan observar en campo, si el Organismo Ejecutor de Obra llev¾ a
+L4728: cabo la ejecuci¾n de los trabajos conforme al proyecto validado por la Comisi¾n, en funci¾n
+L4729: a los criterios tÚcnicos de seguridad estructural y habitabilidad establecidos.
+L4730: 
+L4731: ii. Verificaci¾n de avance. Tiene como finalidad monitorear el avance fÝsico-financiero de la
+L4732: obra, a efecto de evidenciar cualquier situaci¾n relevante en la aplicaci¾n del recurso.
+L4733: 
+L4734: iii. Verificaci¾n de conclusi¾n. Asegurar los parßmetros de calidad y el ejercicio del recurso total
+L4735: en la intervenci¾n.
+L4736: 
+L4737: Esto con la finalidad de contar con mecanismos que permitan asegurar que los recursos del
+L4738: subsidio destinados para la construcci¾n de las acciones de vivienda se hayan ejercido de forma
+L4739: correcta.
+L4740: 
+L4741: m) Comprobaci¾n del otorgamiento del subsidio. Los representantes, entidades federales,
+L4742: estatales, municipales y Entidades Ejecutoras, presentarßn a la Comisi¾n la Carta compromiso
+L4743: (Anexo 11) y la verificaci¾n del reporte mensual de comprobaci¾n de recursos, disponibles en
+L4744: la pßgina electr¾nica
+L4745: 
+L4746: https: //www.gob.mx/conavi/acciones-y-programas/s177-programa-de-vivienda-social-pvs, O
+L4747: en su caso, alg·n otro medio o documento comprobatorio que la Comisi¾n autorice.
+L4748: 
+L4749: La Comisi¾n validarß los documentos citados y toda la informaci¾n recibida, asimismo, realizarß
+L4750: acciones de supervisi¾n de conclusi¾n de obra de conformidad con el proyecto de intervenci¾n
+L4751: de vivienda se±alado en el inciso "d" de este apartado.
+L4752: 
+L4753: 
+L4754: 
+L4755: ===PAGE 73===
+L4756: Desarrollo Territorial 82% Conavi
+L4757: 
+L4758: Secretaria de Desarrolo Agrerl, Ferrari! y Urbano << ti
+L4759: 
+L4760: En caso de que no se formalice el otorgamiento del subsidio federal o la Comisi¾n identifique
+L4761: alg·n incumplimiento por parte de los actores mencionados, se deberß devolver a la Comisi¾n
+L4762: el monto del(os) subsidio(s) que le fueron transferidos, en tÚrminos de lo que al efecto
+L4763: establecen la Ley de Ingresos de la Federaci¾n y el Presupuesto de Egresos de la Federaci¾n
+
+==================== MONTO RECUPERABLE 30% INGRESO (line 7421) ====================
+L7391: SEGUNDA, inciso c) Perfilamiento de las posibles personas beneficiarias, de las Reglas de
+L7392: Operaci¾n del Programa de Vivienda Social (PVS) S177 para el ejercicio fiscal 2026, publicadas en
+L7393: el Diario Oficial de la Federaci¾n el __ de de 2025, se emite la presente:
+L7394: 
+L7395: CONVOCATORIA
+L7396: AL PROGRAMA DE VIVIENDA PARA EL BIENESTAR
+L7397: 
+L7398: Dirigida a las personas no derechohabientes, que no cuenten con vivienda propia y su ingreso
+L7399: 
+L7400: familiar mensual sea de hasta 5 UMAS?38 (2 salarios mÝnimos aproximadamente), que deseen
+L7401: 
+L7402: participar en el proceso de registro de solicitudes, el cual se llevarß a cabo del al
+L7403: de 2026, conforme a las siguientes:
+L7404: 
+L7405: BASES
+L7406: 
+L7407: A) OBJETIVO.
+L7408: Contribuir a la reducci¾n del rezago habitacional mediante la atenci¾n a hogares con bajos ingresos
+L7409: que no cuenten con vivienda propia ni con un mecanismo de afiliaci¾n a la seguridad social para
+L7410: acceder a un financiamiento que les permita obtener una vivienda adecuada.
+L7411: 
+L7412: B) COBERTURA.
+L7413: Podrßn participar las personas que habiten en las zonas de intervenci¾n previamente definidas por
+L7414: la Conavi, conforme a la planeaci¾n territorial establecida para el ejercicio fiscal.
+L7415: 
+L7416: C) FORMA DEL APOYO
+L7417: Se construirß vivienda en conjuntos habitacionales horizontales o verticales, conforme al proyecto
+L7418: aprobado por el Ërgano Colegiado que corresponda.
+L7419: 
+L7420: La Conavi asumirß el costo de la construcci¾n de la vivienda mediante un subsidio al 100%, sin
+L7421: embargo, existirß un monto recuperable calculado en funci¾n del 30% del ingreso mensual familiar
+L7422: reportado por la persona solicitante, con pagos mensuales iguales.
+L7423: 
+L7424: D) CRITERIOS DE ELEGIBILIDAD
+L7425: 
+L7426: 1. Tener 18 a±os o mßs. En caso de ser menor de edad, deberß acreditar tener dependientes
+L7427: econ¾micos en primer grado.
+L7428: 
+L7429: 2. Contar con un ingreso familiar no mayor a 5 veces el valor de la UMA mensual vigente.
+L7430: 
+L7431: 3. No contar con un mecanismo de afiliaci¾n a la seguridad social que les permita acceder a un
+L7432: financiamiento de vivienda.
+L7433: 
+L7434: 4. No haber sido beneficiaria(o) de alg·n programa federal de vivienda.
+L7435: 
+L7436: 5. No contar con vivienda propia.
+L7437: 
+L7438: E) PRIORIZACIËN
+L7439: De acuerdo a la disponibilidad de vivienda del ejercicio fiscal, las personas que pertenezcan a alguno
+L7440: de los siguientes grupos de atenci¾n prioritaria, podrßn tener mayor priorizaci¾n en la asignaci¾n de
+L7441: los financiamientos.
+L7442: 
+L7443: * Poblaci¾n indÝgena y afromexicana
+L7444: * Mujeres jefas de familia
+L7445: 
+L7446: * Personas con discapacidad
+L7447: 
+L7448: * Personas adultas mayores
+L7449: 
+L7450: 36 De acuerdo al valor mensual de la UMA vigente establecido por el INEGI.
+
+==================== DEFINICIONES CONVENIO/ENAJENA (line 945) ====================
+L937: consultarse en la siguiente pßgina electr¾nica:
+L938: https:/Avww.gob.mx/conavi/acciones-y-programas/s177-programa-de-vivienda-social-pvs
+L939: 
+L940: Convenio de coordinaci¾n o de colaboraci¾n: Acuerdo de voluntades entre la Comisi¾n,
+L941: las entidades gubernamentales federales, estatales, municipales, personas fÝsicas o morales de la
+L942: sociedad civil, asÝ como de entes privados y que tiene por objeto establecer los compromisos y
+L943: procedimientos para la aplicaci¾n de recursos en materia habitacional.
+L944: 
+L945: Convenio modificatorio: Acuerdo de voluntades entre la persona beneficiaria, la Comisi¾n,
+L946: y/o los prestadores de servicios, cuya finalidad es establecer los cambios requeridos en la Modalidad,
+L947: y/o LÝnea de apoyo, y/o lÝneas complementarias, y/o Monto del subsidio, y/o plazo para la conclusi¾n
+L948: de las intervenciones, y/o los PS. Para la celebraci¾n de estos instrumentos, serß condici¾n
+L949: indispensable contar con la validaci¾n de la Comisi¾n.
+L950: 
+L951: Convenio para la adquisici¾n de suelo o vivienda: Acuerdo de voluntades entre la
+L952: Comisi¾n, la Persona Promitente Vendedora y la persona beneficiaria en el cual se enajena, para
+L953: adquirir el inmueble que se describa en el convenio, mismo que contiene las especificaciones
+L954: tÚcnicas, de seguridad y los materiales, asÝ como las caracterÝsticas de la escritura, instalaciones y
+L955: acabados de una vivienda adecuada.
+L956: 
+L957: CrÚdito: Tipo de financiamiento por el cual se otorga una cantidad de recurso a la persona
+L958: beneficiaria que cumple con los requisitos y criterios de selecci¾n, que reintegrarß en un plazo
+L959: determinado, de acuerdo con las consideraciones financieras pactadas con la Entidad Ejecutora o
+
+
+################ PATTERNS ################
+
+----- plazo: 40 -----
+L947: y/o LÝnea de apoyo, y/o lÝneas complementarias, y/o Monto del subsidio, y/o plazo para la conclusi¾n
+L958: beneficiaria que cumple con los requisitos y criterios de selecci¾n, que reintegrarß en un plazo
+L1319: una o mßs deficiencias de carßcter fÝsico, mental, intelectual o sensorial, a largo plazo y que al
+L1504: podrß observar de manera detallada los plazos y montos de las aportaciones por realizar del subsidio
+L1999: conforme a los plazos y procedimientos establecidos en el Manual de Operaci¾n; salvo en los casos
+L2064: Una vez entregada la vivienda, hacer de su conocimiento los plazos acordados para realizar
+L2067: plazo establecido para liquidarlos.
+L2183: del plazo de siete dÝas hßbiles siguientes, contados a partir de la fecha en que reciba la notificaci¾n
+L2205: devoluci¾n y reembolso se harß mediante los mecanismos y plazos que determine la Comisi¾n, en
+L2340: momento de solicitar su inscripci¾n al Programa, durante el plazo acordado para su pago. En los
+L3295: DE PLAZOS L═NEA DE APOYO MONTO M┴XIMO DE
+L3449: en el contrato de prestaci¾n de servicios, de acuerdo con los plazos mßximos indicados en estas
+L3451: ministraci¾n. Si por causas justificadas se requiere una ampliaci¾n de plazo o suspensi¾n, se podrß
+L3845: zonas de intervenci¾n en los plazos y tÚrminos establecidos en la convocatoria que para tal efecto
+L3872: Programa. El plazo para estos pagos se determinarß de com·n acuerdo, pudiendo ser de hasta 30
+
+----- amortizacion: 3 -----
+L1503: Tabla de amortizaci¾n: Documento informativo, mediante el cual, la persona beneficiaria
+L2066: cabo. Por lo que deberß conocer, mediante una tabla de amortizaci¾n, los pagos mensuales y el
+L7365: mensualmente, conforme a la tabla de amortizaciones|
+
+----- credito: 107 -----
+L437: crÚdito hipotecario aument¾ 9.7%, es decir, el precio de una vivienda en MÚxico fue de 1,702,000
+L672: ddd) SHCP: SecretarÝa de Hacienda y CrÚdito P·blico.
+L762: cofinanciamiento con y sin crÚdito, la Asistencia tÚcnica serß otorgada por las Entidades Ejecutoras,
+L796: Banco del Bienestar: Sociedad Nacional de CrÚdito, instituci¾n bancaria de desarrollo
+L830: tÚrminos de las disposiciones administrativas emitidas por la SecretarÝa de Hacienda y CrÚdito
+L957: CrÚdito: Tipo de financiamiento por el cual se otorga una cantidad de recurso a la persona
+L1024: Entidad Ejecutora: Es una instancia adherida ante la Comisi¾n, que otorga crÚdito a las
+L1037: Vivienda Social, en el Esquema de Cofinanciamiento sin CrÚdito y Manual de Operaci¾n del
+L1038: Programa de Vivienda Social en el Esquema de Cofinanciamiento con CrÚdito.
+L1048: c) Intermediarios financieros que operen con Sociedades Nacionales CrÚdito;
+L1107: intervenciones habitacionales a travÚs del crÚdito, subsidio, ahorro previo y otras aportaciones de
+L1184: financieros, ya sea otorgando crÚditos, realizando inversiones, manejando ahorros o facilitando
+L1221: Mejoramiento Integral Sustentable: Modalidad operada en cofinanciamiento con crÚdito,
+L1652: bajos ingresos que no puedan ejercer un crÚdito suficiente, sobre todo para la poblaci¾n prioritaria
+L1767: Con crÚdito: Subsidio federal
+
+----- financiamiento: 167 -----
+L38: servicios, edificaci¾n, financiamiento y titulaci¾n mßs bajos de los mercados respectivos, para lo cual,
+L41: mecanismos y programas de financiamiento, subsidio y ahorro previo para la vivienda, en sus
+L43: promoviendo y fomentando las acciones que faciliten el acceso a los recursos y al financiamiento
+L93: de programas, mecanismos de financiamiento y apoyos que aseguren a cada familia el acceso
+L138: La escasez de nueva vivienda se ha agravado por el aumento en el costo del financiamiento
+L247: | 3. Incrementar el acceso | 3.1 Coordinar la implementaci¾n de acciones e impulso al financiamiento de 1
+L308: mecanismos de financiamiento que coadyuven a reducir el dÚficit habitacional para la poblaci¾n con
+L311: Para ello plantea "Impulsar esquemas de financiamiento para grupos en situaci¾n de
+L344: l Objetivo 3. Implementar programas sociales mediante esquemas de financiamiento, subsidios y ahorro |
+L461: 4.3.- Implementar programas sociales mediante esquemas de financiamiento, subsidios y
+L494: se prioriza el financiamiento de vivienda para personas sin seguridad social, de bajos ingresos y en
+L495: situaci¾n de vulnerabilidad, mediante financiamiento con tasa de interÚs cero y, en algunos casos,
+L703: no cuenta con posibilidades de acceder a medios de financiamiento, contribuyendo a reducir el
+L718: en la cual la persona beneficiaria del financiamiento y/o subsidio, acredita mediante la escritura
+L741: aportaciones de las distintas fuentes de financiamiento, sea aplicada a la intervenci¾n habitacional.
+
+----- 30 a±os: 0 -----
+
+----- dÝas: 14 -----
+L4000: informativa en un plazo no mayor a 90 dÝas hßbiles a partir de que se emiti¾ la convocatoria. Las
+L4223: Manual de Operaci¾n de dicho ComitÚ, en un plazo no mayor a 90 dÝas naturales contados a partir
+L4225: Financiamiento tendrß un plazo no mayor a 30 dÝas naturales para sesionar y, en su caso, aprobar
+L4318: 20 dÝas hßbiles posteriores a la recepci¾n de la primera ministraci¾n.
+L4545: del Programa y sus lÝneas de apoyo, en un plazo mßximo de 5 dÝas hßbiles, siempre que exista la
+L4584: Una vez entregados los kits de apertura de cuenta, la Comisi¾n, dentro de los 20 dÝas hßbiles
+L4587: plazo mßximo 5 dÝas hßbiles.
+L4674: f) Presentaci¾n de los casos ante el ComitÚ de Financiamiento. En un plazo no mayor a 90 dÝas
+L5116: ll. Al concluir el ejercicio fiscal, o mßximo dentro de los 30 dÝas siguientes, la Comisi¾n deberß contar
+L5286: las 24 horas del dÝa, los 365 dÝas del a±o o mediante escrito presentado en la SecretarÝa
+L5319: un plazo no mayor de 15 dÝas hßbiles contados a partir de la solicitud y deberßn registrarse en el
+L5401: Ciudad de MÚxico, a los 26 dÝas del mes de diciembre de 2025
+L6630: 3 El recurso estarß disponible en un mßximo de 12 dÝas hßbÝles posteriores a la entrega de su tarjeta, la persona
+L7742: se obliga a entregar a las personas beneficiarias, en un plazo que no excederß de 30 dÝas hßbiles,
+
+----- interÚs: 15 -----
+L70: Sus disposiciones son de orden p·blico e interÚs social y tienen por objeto establecer y regular la
+L140: y la de interÚs social se desplom¾ un 77.2%. Este encarecimiento ha afectado la asequibilidad. El
+L187: https:// ohchr.org/SP/Professionalinterest/Pages/CESCR.aspx
+L495: situaci¾n de vulnerabilidad, mediante financiamiento con tasa de interÚs cero y, en algunos casos,
+L1396: lado, a las personas beneficiarias con sus diferencias de gÚnero, intereses, necesidades,
+L1486: econ¾micas prioritarias de interÚs general*,
+L1949: habitacionales de interÚs social, determinadas conforme a la legislaci¾n local que
+L2058: prendarias, tasas de interÚs, costo anual, monto total a pagar, ahorro previo, vigencia y cualquier
+L2276: geogrßficos a los registrados en el Catßlogo, las personas interesadas deberßn considerar el
+L2579: Serßn intervenidas unidades habitacionales de interÚs social, determinadas conforme a la
+L2685: de ßreas comunes y exteriores a las viviendas en edificios de unidades habitacionales de interÚs
+L3932: Para identificar e integrar la demanda de vivienda, las personas interesadas podrßn realizar
+L5241: interÚs p·blico; y para la emisi¾n y evaluaci¾n de polÝticas de transparencia proactiva. Asimismo, la
+L6225: Nombre y Firma del interesado
+L7470: Las personas interesadas podrßn realizar su registro de forma individual y directa a travÚs de la
+
+----- subsidio: 333 -----
+L41: mecanismos y programas de financiamiento, subsidio y ahorro previo para la vivienda, en sus
+L344: l Objetivo 3. Implementar programas sociales mediante esquemas de financiamiento, subsidios y ahorro |
+L461: 4.3.- Implementar programas sociales mediante esquemas de financiamiento, subsidios y
+L530: Tipo de acci¾n: Subsidio
+L701: Acompa±amiento social: Proceso de intervenci¾n, dentro del esquema Subsidio 100%
+L705: cuando los montos del subsidio para mejoramientos sean menores o iguales a 12 veces el valor de
+L712: podrß otorgar un subsidio para adquirir una superficie de suelo destinada a la producci¾n social de
+L718: en la cual la persona beneficiaria del financiamiento y/o subsidio, acredita mediante la escritura
+L734: subsidio de una vivienda terminada, en segunda o posterior transmisi¾n, individual o en conjunto,
+L753: asignaci¾n de subsidios a personas beneficiarias.
+L768: Se considerarß que, no serß necesaria la Asistencia tÚcnica, cuando los montos del subsidio
+L777: Comisi¾n y, cuando asÝ lo determine la persona beneficiaria del subsidio, podrßn desarrollar la
+L825: Comisi¾n adquiridas por la aprobaci¾n de un subsidio en el ComitÚ de Financiamiento, cuyos
+L826: recursos no fueron ejercidos por lo que se realiza la recuperaci¾n total del subsidio.
+L829: otorgado un subsidio para vivienda y que el mismo no sea aplicado, las cuales se determinarßn en
+
+----- ahorro previo: 12 -----
+L41: mecanismos y programas de financiamiento, subsidio y ahorro previo para la vivienda, en sus
+L740: Ahorro previo: Aportaci¾n econ¾mica de las personas beneficiarias que, sumada a las
+L742: Podrßn ser considerados como ahorro previo, el dinero, la mano de obra y/o la aportaci¾n de
+L1026: subsidio federal y al ahorro previo de la persona beneficiaria. Ademßs de actuar como organismo
+L1107: intervenciones habitacionales a travÚs del crÚdito, subsidio, ahorro previo y otras aportaciones de
+L1773: complementarse con ahorro previo
+L2058: prendarias, tasas de interÚs, costo anual, monto total a pagar, ahorro previo, vigencia y cualquier
+L2427: pueden ser: Subsidio Conavi, crÚdito de Entidad Ejecutora, ahorro previo de la persona beneficiaria,
+L2437: un crÚdito aprobado por alguna Entidad Ejecutora, podrß complementario con ahorro previo, con
+L2567: federal aportado por la SENER a travÚs del FOTEASE, hasta 30% de ahorro previo de la persona
+L3477: XI. El ahorro previo, s¾lo se aporta en los casos en que el subsidio se opera en
+L3590: acompa±a al subsidio federal y al ahorro previo de la posible persona beneficiaria.
+
+----- enganche: 0 -----
+
+----- sistema de pensiones: 26 -----
+L18: Orgßnico de Financiera para el Bienestar y el Acuerdo n·mero JG-10E-20112025-02, tomado en la
+L579: m) FINABIEN: Financiera para el Bienestar.
+L828: Cargas financieras: Obligaciones de pago generadas en cualquier modalidad en que sea
+L959: determinado, de acuerdo con las consideraciones financieras pactadas con la Entidad Ejecutora o
+L960: instancia financiera que lo otorga, para destinarla a una intervenci¾n habitacional.
+L1058: Entidades Financieras: Instituci¾n del sistema financiero mexicano en la cual la Comisi¾n
+L1089: Financiera para el Bienestar o FINABIEN: Es una instituci¾n financiera del Gobierno de
+L1090: MÚxico que tiene como objetivo principal promover la inclusi¾n financiera y el Bienestar social,
+L1183: Instancia Financiera: Instituci¾n o entidad que se encarga de gestionar recursos
+L1212: se deben apegar las Entidades Ejecutoras, Entidades Financieras, Prestadores de Servicios, la
+L2065: sus aportaciones para que acuda a las sucursales de Financiera para el Bienestar para llevarlos a
+L2104: cofinanciamiento, la relacionada con el crÚdito que le otorgue la instancia financiera.
+L2130: de la cuenta bancaria ante la instituci¾n financiera en donde recibirß el subsidio, cuando aplique.
+L2203: En todos los supuestos de devoluci¾n, se adicionarßn las cargas financieras
+L2331: administrado por la Financiera para el Bienestar, conforme a lo que establezcan los instrumentos
