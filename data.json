@@ -82,7 +82,6 @@
       "entregadas_hasta_agosto_2026": 0,
       "ubicacion": "Zona Oriente, a un costado del Periférico",
       "constructora": "CAQO S.A. de C.V. (hermanos Quiroz)",
-      "senalamientos_locales": "Según El Grillo de Yucatán: sin estudios claros de impacto ambiental y obras por asignación directa desde hace más de una década.",
       "fuente": 15
     },
 
@@ -152,9 +151,9 @@
       "Mojoneras (linderos delimitados)",
       "Escrituración inmediata incluida"
     ],
-    "promotor": "Jorge Alberto Vales Traconis (exalcalde de Tizimín) y dos socios (primos)",
-    "terreno_comprado_en": "2004, por $153,296 ($1.43 por m²)",
     "en_venta_desde": "2026-01",
+    "promotor": "Jorge Alberto Vales Traconis, exalcalde de Tizimín, y dos socios (primos)",
+    "terreno_comprado_en": "2004, por $153,296 ($1.43 por m²)",
     "autorizacion_sds": "Fase 1 en proceso: consulta pública realizada 11-18 feb 2026",
     "desarrollo_previo": "Monte Verde: 256 lotes de inversión autorizados por la SDS, en venta desde 2024 (mismo grupo familiar)",
 
@@ -180,8 +179,8 @@
         "fuente": 11
       },
       {
-        "titulo": "El vendedor es de la ciudad",
-        "detalle": "Lo impulsan Jorge Alberto Vales Traconis y su familia (fue presidente municipal de Tizimín). Ya tenían en venta otro desarrollo, Monte Verde, 256 lotes autorizados por la SDS desde 2024.",
+        "titulo": "Detrás está un exalcalde de Tizimín",
+        "detalle": "Jorge Alberto Vales Traconis, exalcalde de la ciudad, impulsa el desarrollo junto a un grupo familiar con experiencia previa en lotes de inversión autorizados por la SDS. Es alguien conocido en la localidad, no un foráneo.",
         "fuente": 6
       },
       {
@@ -222,7 +221,7 @@
     "contras_suaves": [
       { "titulo": "Permiso de construcción a cargo del comprador", "detalle": "Como es propio de los lotes de inversión, cada propietario tramita su permiso." },
       { "titulo": "Autorización de fase 1 en proceso", "detalle": "La SDS realizó la consulta pública en febrero de 2026; el trámite continúa." },
-      { "titulo": "Promotor con trayectoria local", "detalle": "Impulsado por una familia con amplia experiencia en desarrollo inmobiliario y gobierno local (el promotor fue presidente municipal de Tizimín)." },
+      { "titulo": "Promotor exalcalde con trayectoria", "detalle": "Lo impulsa un exalcalde de Tizimín con amplia experiencia en desarrollo inmobiliario y conocimiento de la zona." },
       { "titulo": "Diferencia con Casas del Bienestar", "detalle": "Mientras las Casas del Bienestar se entregan en régimen de condominio (terreno compartido), en Gran Bosques cada lote es propiedad individual con escritura propia y linderos definidos." }
     ]
   },

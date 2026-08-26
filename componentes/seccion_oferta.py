@@ -36,6 +36,11 @@ def render(datos):
         fuente = f" *(Fuente {razon['fuente']})*" if razon.get("fuente") else ""
         st.markdown(f"**{numero}.** {razon['titulo']}. {razon['detalle']}{fuente}")
 
+    st.info(
+        f"**¿Quién está detrás?** {gb['promotor']}. El terreno pertenece al grupo "
+        f"desde {gb['terreno_comprado_en']}. Es un exalcalde de la ciudad, una persona "
+        f"conocida en Tizimín, no un promotor foráneo."
+    )
 
     st.markdown("### Lo que conviene tomar en cuenta")
     for punto in gb["contras_suaves"]:
