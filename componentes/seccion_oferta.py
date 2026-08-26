@@ -6,7 +6,7 @@ from util import fmt_moneda
 def render(datos):
     gb = datos["granbosques"]
 
-    st.markdown("## 4. La oferta local: Gran Bosques (Zona Norte)")
+    st.markdown("## 4. La oferta local")
 
     st.markdown(f"""
     En la zona Norte de Tizimín ya se venden lotes, sin esperar al programa.
