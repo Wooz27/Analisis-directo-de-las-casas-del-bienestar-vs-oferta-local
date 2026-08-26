@@ -2,7 +2,7 @@ import altair as alt
 import pandas as pd
 
 from calculos.simulador import tabla_subsidios
-from util import COLOR_BIENESTAR, COLOR_GRANBOSQUES, COLOR_NEUTRO
+from util import COLOR_BIENESTAR, COLOR_NEUTRO
 
 
 def grafica_tabulador(datos):
@@ -92,30 +92,4 @@ def grafica_restricciones(datos):
             ],
         )
         .properties(height=280)
-    )
-
-
-def grafica_pago_acumulado(df_curva):
-    return (
-        alt.Chart(df_curva)
-        .mark_line(strokeWidth=3)
-        .encode(
-            x=alt.X("anio:Q", scale=alt.Scale(domain=[0, 30]),
-                    axis=alt.Axis(title="Años desde hoy")),
-            y=alt.Y("monto:Q", axis=alt.Axis(title="Pagado acumulado (MXN)", format="$,.0f")),
-            color=alt.Color(
-                "opcion:N",
-                scale=alt.Scale(
-                    domain=["Casa del Bienestar", "Gran Bosques (lote + construcción)"],
-                    range=[COLOR_BIENESTAR, COLOR_GRANBOSQUES],
-                ),
-                legend=alt.Legend(title=None, orient="bottom"),
-            ),
-            tooltip=[
-                alt.Tooltip("anio:Q", title="Año"),
-                alt.Tooltip("opcion:N", title="Opción"),
-                alt.Tooltip("monto:Q", title="Pagado", format="$,.0f"),
-            ],
-        )
-        .properties(height=420)
     )

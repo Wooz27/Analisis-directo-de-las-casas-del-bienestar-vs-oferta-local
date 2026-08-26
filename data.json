@@ -17,18 +17,13 @@
       "interes_porcentaje": 0,
       "porcentaje_ingreso_mensualidad": 0.30,
       "plazo_maximo_meses": 360,
+      "opciones_costo_vivienda": [500000, 550000, 600000, 630000],
       "nota_costo": "La RO 2026 (Anexo 10) usa $500,000 como costo referencial. En Yucatán los medios reportan entre $500,000 y $600,000."
     },
 
     "tabulador_oficial_dof": {
       "explicacion": "Tabla indicativa de pagos (Anexo 10, RO 2026) con costo referencial de $500,000. A mayor ingreso, menor subsidio. Solo 4 valores son oficiales (leídos del DOF); los demás se calculan con la fórmula del programa: monto_recuperable = 0.30 x ingreso x 360.",
       "ingresos_mensuales": [0, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8500, 10000, 12000, 16728],
-      "subsidio_porcentaje_oficial": {
-        "0": 100.0,
-        "1000": 78.4,
-        "2000": 56.8,
-        "3000": 35.2
-      },
       "nota_oficial": "Valores oficiales del DOF para 0, $1,000, $2,000 y $3,000. En el tramo alto, la tabla del DOF marca 0% de subsidio (se paga el costo total)."
     },
 
@@ -195,6 +190,11 @@
         "fuente": 22
       },
       {
+        "titulo": "Propiedad individual, no compartida",
+        "detalle": "A diferencia de las Casas del Bienestar (régimen de condominio donde el terreno es de todos), en Gran Bosques cada lote tiene escritura propia con linderos definidos. No hay copropietarios ni cuotas de mantenimiento obligatorias.",
+        "fuente": 22
+      },
+      {
         "titulo": "El trámite es sencillo",
         "detalle": "$1,000 de separación, el enganche, y a pagar. Sin registro federal, sin cédula socioeconómica, sin visita domiciliaria ni sorteo.",
         "fuente": 22
@@ -222,15 +222,16 @@
     "contras_suaves": [
       { "titulo": "Permiso de construcción a cargo del comprador", "detalle": "Como es propio de los lotes de inversión, cada propietario tramita su permiso." },
       { "titulo": "Autorización de fase 1 en proceso", "detalle": "La SDS realizó la consulta pública en febrero de 2026; el trámite continúa." },
-      { "titulo": "Promotor con trayectoria local", "detalle": "Impulsado por una familia con amplia experiencia en desarrollo inmobiliario y gobierno local (el promotor fue presidente municipal de Tizimín)." }
+      { "titulo": "Promotor con trayectoria local", "detalle": "Impulsado por una familia con amplia experiencia en desarrollo inmobiliario y gobierno local (el promotor fue presidente municipal de Tizimín)." },
+      { "titulo": "Diferencia con Casas del Bienestar", "detalle": "Mientras las Casas del Bienestar se entregan en régimen de condominio (terreno compartido), en Gran Bosques cada lote es propiedad individual con escritura propia y linderos definidos." }
     ]
   },
 
   "simulador": {
     "explicacion": "Comparación de costo total a 30 años. Bienestar: mensualidad = 30% del ingreso, hasta 360 meses, costo referencial configurable. Gran Bosques: enganche + 48 mensualidades + construcción estimada (slider).",
-    "costo_construccion_m2_minimo": 8000,
+    "costo_construccion_m2_minimo": 4000,
     "costo_construccion_m2_maximo": 15000,
-    "costo_construccion_m2_defecto": 11000,
+    "costo_construccion_m2_defecto": 8000,
     "metros_cuadrados_construccion_defecto": 60
   },
 

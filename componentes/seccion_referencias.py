@@ -17,7 +17,7 @@ def render(datos):
 
     st.info(
         "**Sobre el autor.** Este análisis fue hecho por Reynaldo Manzanilla, estudiante "
-        "de Data Science en IEU Puebla. Las cifras provienen de fuentes públicas (DOF, "
+        "de Data Science en IEU Puebla. Las cifras provienen de fuentes públicas ( "
         "Gobierno de Yucatán y medios locales) y de cálculos propios; todos los datos "
         "editables viven en el archivo data.json."
     )

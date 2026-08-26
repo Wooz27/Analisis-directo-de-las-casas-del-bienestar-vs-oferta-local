@@ -8,6 +8,8 @@ MESES = {
 CLARO = dict(texto="#212F3D", fecha="#5D6D7E", linea="#D5DBDB", neutro="#8A8F98")
 OSCURO = dict(texto="#EAECEE", fecha="#AAB7B8", linea="#515A5A", neutro="#8A8F98")
 
+#cuaidado con mover esta plantilla, sobre escribe el style que trae stremlit para tener un linea visible
+
 PLANTILLA = """
 <style>
 .tl {{ position: relative; margin: 8px 0 8px 10px; padding-left: 26px; }}

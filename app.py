@@ -10,7 +10,7 @@ from util import cargar_datos, fmt_moneda
 
 st.set_page_config(
     page_title="Tu casa en Tizimín: Bienestar vs oferta local",
-    page_icon="assets/icono.svg",
+    page_icon="assets/casa.png",
     layout="centered",
 )
 
@@ -34,7 +34,7 @@ dos, todos verificables.
 """)
 
 st.divider()
-resultado_bienestar = render_bienestar(datos)
+render_bienestar(datos)
 st.divider()
 render_avance(datos)
 st.divider()
@@ -42,6 +42,6 @@ render_restricciones(datos)
 st.divider()
 render_oferta(datos)
 st.divider()
-render_comparacion(datos, resultado_bienestar)
+render_comparacion(datos)
 st.divider()
 render_referencias(datos)

@@ -5,7 +5,7 @@ from calculos.simulador import calcular_granbosques
 from util import fmt_moneda
 
 
-def render(datos, resultado_bienestar):
+def render(datos):
     gb = datos["granbosques"]
     simulador = datos["simulador"]
 
@@ -72,6 +72,7 @@ def render(datos, resultado_bienestar):
         "Casa del Bienestar": "Hasta 2 salarios mínimos (5 UMA)",
         OFERTA_LOCAL: "Sin tope"},
     ])
+
     st.dataframe(tabla, hide_index=True, width="stretch")
 
     st.success(

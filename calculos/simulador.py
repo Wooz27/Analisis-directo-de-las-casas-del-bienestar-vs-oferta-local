@@ -42,20 +42,3 @@ def tabla_subsidios(datos):
         subsidio_pct = max(0.0, (1 - ingreso * factor / costo_ref) * 100)
         filas.append({"Ingreso": f"${ingreso:,}", "Subsidio": round(subsidio_pct, 1)})
     return pd.DataFrame(filas)
-
-
-def curvas_pago_30_anios(resultado_bienestar, resultado_granbosques, datos):
-    gb = datos["granbosques"]
-    filas = []
-    for anio in range(31):
-        meses = anio * 12
-        pagado_bienestar = min(resultado_bienestar["mensualidad"] * meses,
-                            resultado_bienestar["monto_recuperable"])
-        pagado_granbosques = (resultado_granbosques["costo_construccion"]
-                            + gb["enganche"]
-                              + gb["mensualidad"] * min(meses, gb["meses"]))
-        filas.append({"anio": anio, "opcion": "Casa del Bienestar",
-                    "monto": round(pagado_bienestar)})
-        filas.append({"anio": anio, "opcion": "Gran Bosques (lote + construcción)",
-                    "monto": round(pagado_granbosques)})
-    return pd.DataFrame(filas)

@@ -24,10 +24,11 @@ def render(datos):
             "Ingreso mensual familiar (MXN)",
             min_value=2000, max_value=16728, value=8000, step=100,
         )
+        costos = datos["bienestar"]["costos"]
         costo_vivienda = st.select_slider(
             "Costo de la vivienda (MXN)",
-            options=[500_000, 550_000, 600_000, 630_000],
-            value=500_000,
+            options=costos["opciones_costo_vivienda"],
+            value=costos["costo_referencia_dof"],
         )
     with derecha:
         st.caption(
@@ -61,5 +62,3 @@ def render(datos):
         "tabla de pagos. Y si dejas de pagar, tienes 7 días hábiles para ponerte al "
         "corriente; si no, el gobierno te devuelve la casa."
     )
-
-    return resultado

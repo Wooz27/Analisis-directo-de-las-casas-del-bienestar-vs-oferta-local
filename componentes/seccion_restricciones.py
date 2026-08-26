@@ -16,6 +16,14 @@ def render(datos):
         fuente = f" *(Fuente {regla['fuente']})*" if regla.get("fuente") else ""
         st.markdown(f"**{numero}.** {regla['titulo']}. {regla['detalle']}{fuente}")
 
-    st.markdown("### ¿Cuánto tiempo dura cada regla?")
+    st.markdown("### Ambiente compartido")
+    st.markdown("""
+    La vivienda del programa se entrega en régimen de condominio: es un espacio 
+    compartido con otros compradores, similar a un departamento en edificio. 
+    El terreno no te pertenece de forma individual, incluso después de 10 años. 
+    La propiedad es en copropiedad con los demás beneficiarios del fraccionamiento.
+    """)
+
+    st.markdown("### ¿Cuántos años dura cada regla?")
     st.altair_chart(grafica_restricciones(datos), width="stretch")
     st.caption("Fuente: Reglas de Operación 2026 (DOF), apartados H e I y Anexo 11.")

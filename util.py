@@ -4,7 +4,6 @@ from pathlib import Path
 CARPETA_PROYECTO = Path(__file__).parent
 
 COLOR_BIENESTAR = "#2E86AB"
-COLOR_GRANBOSQUES = "#2A9D45"
 COLOR_NEUTRO = "#9AA3AF"
 
 
